@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-11-28T07:17:07Z",
- "checked_at": "2026-11-28T07:17:07Z",
+ "updated_at": "2026-11-28T16:53:37Z",
+ "checked_at": "2026-11-28T16:53:37Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+   "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+   "source": "The Guardian",
+   "published": "2026-11-28T16:00:43Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the…"
+  },
   {
    "title": "‘The key is pricing realistically’: how to sell your home in a falling market",
    "link": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
