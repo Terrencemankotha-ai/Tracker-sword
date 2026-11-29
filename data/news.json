@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T14:54:49Z",
- "checked_at": "2026-11-29T14:54:49Z",
+ "updated_at": "2026-11-29T18:56:35Z",
+ "checked_at": "2026-11-29T18:56:35Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -464,17 +464,6 @@
     "AUD"
    ],
    "summary": "The area has attracted investors and even a buyer from Australia, but locals struggle to afford homes."
-  },
-  {
-   "title": "Australia may be headed for recession, former Federal Reserve economist says",
-   "link": "https://www.abc.net.au/news/2026-11-23/sahm-rule-recession-indicator-australia-november-2026/107408750",
-   "source": "ABC News (AU)",
-   "published": "2026-11-22T18:00:00Z",
-   "codes": [
-    "USD",
-    "AUD"
-   ],
-   "summary": "The economist behind a famous recession indicator says Australia should be wary of rising unemployment."
   }
  ]
 }
