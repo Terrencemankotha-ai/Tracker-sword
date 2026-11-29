@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-11-28T16:53:37Z",
- "checked_at": "2026-11-28T16:53:37Z",
+ "updated_at": "2026-11-29T11:29:13Z",
+ "checked_at": "2026-11-29T11:29:13Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
+   "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
+   "source": "The Guardian",
+   "published": "2026-11-29T11:26:44Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change Last week’s bleak news of a 26% rise in the energy price cap in…"
+  },
   {
    "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
    "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
@@ -445,16 +455,6 @@
     "AUD"
    ],
    "summary": "The economist behind a famous recession indicator says Australia should be wary of rising unemployment."
-  },
-  {
-   "title": "The looming UK winter may spawn a double headache for Andy Burnham | Richard Partington",
-   "link": "https://www.theguardian.com/business/2026/nov/22/looming-uk-winter-spawns-double-headache-for-andy-burnham",
-   "source": "The Guardian",
-   "published": "2026-11-22T11:24:22Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "‘Raising growth in every postcode’ has been the PM’s rallying cry but deep regional disparities and rising energy bills pose problems this winter Andy Burnham faces two, related problems: Britain faces deep regional…"
   }
  ]
 }
