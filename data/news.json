@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-11-29T11:29:13Z",
- "checked_at": "2026-11-29T11:29:13Z",
+ "updated_at": "2026-11-29T13:44:59Z",
+ "checked_at": "2026-11-29T13:44:59Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The new ECB team could quickly be tested",
+   "link": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-11-29T12:11:05Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Pablo Hernández de Cos and his colleagues have no time to be complacent"
+  },
   {
    "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
    "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
