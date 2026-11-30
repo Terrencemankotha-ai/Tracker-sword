@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-11-30T02:44:50Z",
- "checked_at": "2026-11-30T02:44:50Z",
+ "updated_at": "2026-11-30T05:52:34Z",
+ "checked_at": "2026-11-30T05:52:34Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "FirstFT: Far right set to join Spanish government as Sánchez defeated",
+   "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-11-30T05:36:07Z",
+   "codes": [
+    "XAU"
+   ],
+   "summary": "Also in today’s newsletter: petrol prices and illicit gold trade"
+  },
+  {
+   "title": "Nearly half of BoE policymakers to leave within a week next year",
+   "link": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-11-30T05:00:26Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Alan Taylor will not seek a second term, central bank says, meaning four of its nine members will change in 2027"
+  },
+  {
+   "title": "Time for Warsh to be himself",
+   "link": "https://www.ft.com/content/5507b51f-d06e-4eb3-b618-df5e28fbc10f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-11-30T05:00:17Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "And end the Fed’s habit of favouring Wall Street over Main Street"
+  },
   {
    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
    "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
