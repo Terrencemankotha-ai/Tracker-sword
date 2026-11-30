@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T13:58:57Z",
- "checked_at": "2026-11-30T13:58:57Z",
+ "updated_at": "2026-11-30T15:12:18Z",
+ "checked_at": "2026-11-30T15:12:18Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -14,6 +14,16 @@
     "AUD"
    ],
    "summary": "Australia's biggest downturn in property prices in records dating back to the 1980s has hit, and economists and real estate agents expect further house price falls into next year."
+  },
+  {
+   "title": "The Fed should kill calendar-based forecasting, not forward guidance",
+   "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
+   "source": "Financial Times",
+   "published": "2026-11-30T12:43:38Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Ending the central bank’s seasonal affective disorder"
   },
   {
    "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
