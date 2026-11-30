@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T21:31:47Z",
- "checked_at": "2026-11-30T21:31:47Z",
+ "updated_at": "2026-11-30T22:44:54Z",
+ "checked_at": "2026-11-30T22:44:54Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -485,6 +485,16 @@
     "JPY"
    ],
    "summary": "China, the EU, Japan and South Korea expected to be hit by levies as US president doubles down on trade strategy"
+  },
+  {
+   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+   "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+   "source": "CNBC",
+   "published": "2026-11-24T13:33:26Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027."
   },
   {
    "title": "Asia-Pacific markets rally as Huang’s return to Nvidia reignites AI trade, despite US political backlash – business live",
