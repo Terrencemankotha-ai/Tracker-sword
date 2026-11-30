@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T15:12:18Z",
- "checked_at": "2026-11-30T15:12:18Z",
+ "updated_at": "2026-11-30T16:36:42Z",
+ "checked_at": "2026-11-30T16:36:42Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -514,26 +514,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "How important are Nvidia and Jensen Huang to the US economy?",
-   "link": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-11-23T16:12:35Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Nvidia chief executive has been at the centre of the artificial intelligence boom."
-  },
-  {
-   "title": "The surprising reason businesses can’t keep up with customer demand. Hint: It’s not just a strong U.S. economy.",
-   "link": "https://www.marketwatch.com/story/the-surprising-reason-businesses-cant-keep-up-with-customer-demand-hint-its-not-just-a-strong-u-s-economy-70be4a01?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-11-23T16:03:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The economy is on track to grow 3% in the final three months of 2026, a pair of S&P surveys showed, aided by rising customer demand and the hope for more political stabilityafter the U.S. elections."
   }
  ]
 }
