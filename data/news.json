@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T20:22:55Z",
- "checked_at": "2026-11-30T20:22:55Z",
+ "updated_at": "2026-11-30T21:31:47Z",
+ "checked_at": "2026-11-30T21:31:47Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -515,26 +515,6 @@
     "AUD"
    ],
    "summary": "Labor has been complacent. But deep cuts designed to kill inflation would come at least six months too late A pivot towards austerity in next month’s mid-year budget would come far too late in the battle against…"
-  },
-  {
-   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-   "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-   "source": "CNBC",
-   "published": "2026-11-23T21:02:17Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027."
-  },
-  {
-   "title": "Japan's defense spending pitted against sales tax cut in budget tug-of-war",
-   "link": "https://asia.nikkei.com/politics/japan-s-defense-spending-pitted-against-sales-tax-cut-in-budget-tug-of-war",
-   "source": "Nikkei Asia",
-   "published": "2026-11-23T20:56:04Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
