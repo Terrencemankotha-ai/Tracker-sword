@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-01T04:04:40Z",
- "checked_at": "2026-12-01T04:04:40Z",
+ "updated_at": "2026-12-01T06:25:15Z",
+ "checked_at": "2026-12-01T06:25:15Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "France says the US is ready to lower champagne tariffs",
+   "link": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-01T05:00:38Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Trade minister Nicolas Forissier tells journalists that Washington is ‘starting to move’ on reducing the 10% rate"
+  },
   {
    "title": "Bond traders are betting on more Fed rate hikes beyond December",
    "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
