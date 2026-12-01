@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T22:44:54Z",
- "checked_at": "2026-11-30T22:44:54Z",
+ "updated_at": "2026-12-01T04:04:40Z",
+ "checked_at": "2026-12-01T04:04:40Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -515,16 +515,6 @@
     "EUR"
    ],
    "summary": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity."
-  },
-  {
-   "title": "A slash-and-burn budget update could push Australia into a recession. Jim Chalmers has a fine line to tread | Patrick Commins",
-   "link": "https://www.theguardian.com/business/2026/nov/24/mid-year-budget-cuts-recession-inflation-unemployment-australia-jim-chalmers",
-   "source": "The Guardian",
-   "published": "2026-11-24T01:51:56Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Labor has been complacent. But deep cuts designed to kill inflation would come at least six months too late A pivot towards austerity in next month’s mid-year budget would come far too late in the battle against…"
   }
  ]
 }
