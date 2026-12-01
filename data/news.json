@@ -1,10 +1,70 @@
 {
- "updated_at": "2026-12-01T09:10:43Z",
- "checked_at": "2026-12-01T09:10:43Z",
+ "updated_at": "2026-12-01T11:50:40Z",
+ "checked_at": "2026-12-01T11:50:40Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "source": "CNBC",
+   "published": "2026-12-01T11:23:18Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
+  },
+  {
+   "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-01T10:50:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem"
+  },
+  {
+   "title": "Eurozone inflation eases to 3.7% in November",
+   "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-01T10:43:20Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Consumer price growth remains far above the ECB’s 2% target"
+  },
+  {
+   "title": "Lagarde set to be named World Economic Forum chair",
+   "link": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-01T10:35:30Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "European Central Bank president’s appointment ends period of leadership uncertainty at body behind elite conference"
+  },
+  {
+   "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+   "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
+   "source": "The Guardian",
+   "published": "2026-12-01T09:42:05Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding,…"
+  },
+  {
+   "title": "RBA governor warns of more pain to bring inflation down",
+   "link": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244",
+   "source": "ABC News (AU)",
+   "published": "2026-12-01T09:15:57Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "RBA governor Michelle Bullock says interest rates are already weighing on the economy, but with risks on inflation and unemployment, the central bank must remain \"agile\" and be ready to change course."
+  },
   {
    "title": "Kevin Warsh and the ghost of Christmas past",
    "link": "https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974?syn-25a6b1a6=1",
@@ -14,6 +74,16 @@
     "USD"
    ],
    "summary": "2018 redux?"
+  },
+  {
+   "title": "Worthwhile Canadian core inflation initiative",
+   "link": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
+   "source": "Financial Times",
+   "published": "2026-12-01T05:30:08Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The US Federal Reserve should not just follow its counterpart to the north in measuring underlying inflation but go further"
   },
   {
    "title": "France says the US is ready to lower champagne tariffs",
