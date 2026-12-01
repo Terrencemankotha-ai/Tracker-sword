@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-01T11:50:40Z",
- "checked_at": "2026-12-01T11:50:40Z",
+ "updated_at": "2026-12-01T14:10:42Z",
+ "checked_at": "2026-12-01T14:10:42Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
+   "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-01T13:16:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "If there’s been one reliable rule since the 1960s, it’s that the broader U.S. economy cannot escape a sharp downturn in the housing market."
+  },
+  {
+   "title": "The real challenge for Hernández de Cos at ECB",
+   "link": "https://www.ft.com/content/4bcde274-1bca-4e47-b74e-8f04d9646d9b?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-01T12:30:02Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Eurozone’s new central bank president has opportunity to transform euro"
+  },
+  {
+   "title": "Dip in inflation unlikely to deter ECB’s December rate rise",
+   "link": "https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a",
+   "source": "Financial Times",
+   "published": "2026-12-01T12:22:40Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP"
+  },
   {
    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -575,16 +605,6 @@
     "JPY"
    ],
    "summary": "China, the EU, Japan and South Korea expected to be hit by levies as US president doubles down on trade strategy"
-  },
-  {
-   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-   "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-   "source": "CNBC",
-   "published": "2026-11-24T13:33:26Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027."
   }
  ]
 }
