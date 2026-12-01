@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-01T18:34:46Z",
- "checked_at": "2026-12-01T18:34:46Z",
+ "updated_at": "2026-12-01T22:46:07Z",
+ "checked_at": "2026-12-01T22:46:07Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-01T22:22:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy."
+  },
+  {
+   "title": "Australia urges US to avoid tariffs on lamb imports",
+   "link": "https://www.abc.net.au/news/2026-12-02/us-government-urged-drop-lamb-import-tariff-australia/107449956",
+   "source": "ABC News (AU)",
+   "published": "2026-12-01T20:55:25Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Australia's ambassador says any restriction on imports would push up prices for lamb meat in the US and risk damaging the growing popularity of the protein amongst local consumers."
+  },
   {
    "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
    "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
@@ -565,16 +585,6 @@
     "AUD"
    ],
    "summary": "The consumer price index has come in hotter than expected and underlying inflation has also risen, leaving Australia grappling with accelerating price rises and increasing unemployment."
-  },
-  {
-   "title": "Corporate Japan logs record first-half profit on AI demand, soft yen",
-   "link": "https://asia.nikkei.com/business/companies/corporate-japan-logs-record-first-half-profit-on-ai-demand-soft-yen",
-   "source": "Nikkei Asia",
-   "published": "2026-11-24T20:58:05Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
