@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T10:59:27Z",
- "checked_at": "2026-12-02T10:59:27Z",
+ "updated_at": "2026-12-02T13:13:56Z",
+ "checked_at": "2026-12-02T13:13:56Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -575,16 +575,6 @@
     "USD"
    ],
    "summary": "The measure of inflation used by the Federal Reserve to influence U.S. interest rates rose again in October at an accelerated rate, virtually assuring the central bank will increase borrowing costs next month."
-  },
-  {
-   "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-   "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "source": "CNBC",
-   "published": "2026-11-25T12:26:41Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh."
   }
  ]
 }
