@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-01T22:46:07Z",
- "checked_at": "2026-12-01T22:46:07Z",
+ "updated_at": "2026-12-02T00:45:24Z",
+ "checked_at": "2026-12-02T00:45:24Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Australia GDP expands 0.3% in third quarter as wage growth slows",
+   "link": "https://asia.nikkei.com/economy/australia-gdp-expands-0.3-in-third-quarter-as-wage-growth-slows",
+   "source": "Nikkei Asia",
+   "published": "2026-12-02T00:45:24Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Shareholders who took on Australia's biggest bank lose High Court challenge",
+   "link": "https://www.abc.net.au/news/2026-12-02/commonwealth-bank-shareholders-lose-high-court-challenge/107450176",
+   "source": "ABC News (AU)",
+   "published": "2026-12-02T00:12:43Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "A group of shareholders who took on the Commonwealth Bank have lost a High Court challenge for damages over inflated share prices."
+  },
+  {
+   "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
+   "link": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-01T23:28:14Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry"
+  },
   {
    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
    "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
@@ -575,16 +605,6 @@
     "EUR"
    ],
    "summary": "Leaders try to find alternative role for Dutch contender as they prepare to endorse his Spanish rival to head central bank"
-  },
-  {
-   "title": "Inflation rises more than expected in 'RBA's worst nightmare'",
-   "link": "https://www.abc.net.au/news/2026-11-25/abs-october-cpi-inflation-rises-year-/107424668",
-   "source": "ABC News (AU)",
-   "published": "2026-11-25T00:42:21Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The consumer price index has come in hotter than expected and underlying inflation has also risen, leaving Australia grappling with accelerating price rises and increasing unemployment."
   }
  ]
 }
