@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-02T19:58:41Z",
- "checked_at": "2026-12-02T19:58:41Z",
+ "updated_at": "2026-12-02T22:00:21Z",
+ "checked_at": "2026-12-02T22:00:21Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan's retail government bond sales soar as market set to widen",
+   "link": "https://asia.nikkei.com/business/markets/bonds/japan-s-retail-government-bond-sales-soar-as-market-set-to-widen",
+   "source": "Nikkei Asia",
+   "published": "2026-12-02T22:00:21Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Yen falls past 161 to dollar as strong US economy bolsters greenback-buying",
    "link": "https://asia.nikkei.com/business/markets/currencies/yen-falls-past-161-to-dollar-as-strong-us-economy-bolsters-greenback-buying",
@@ -506,16 +516,6 @@
     "USD"
    ],
    "summary": "The report will help cement the coming December Federal Reserve interest rate rise"
-  },
-  {
-   "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
-   "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
-   "source": "CNBC",
-   "published": "2026-11-25T21:56:43Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
   }
  ]
 }
