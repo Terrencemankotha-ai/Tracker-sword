@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T17:57:28Z",
- "checked_at": "2026-12-02T17:57:28Z",
+ "updated_at": "2026-12-02T19:58:41Z",
+ "checked_at": "2026-12-02T19:58:41Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -516,46 +516,6 @@
     "USD"
    ],
    "summary": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?"
-  },
-  {
-   "title": "The Fed says inflation hasn’t gotten any better ahead of its key December vote to raise rates",
-   "link": "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-11-25T19:39:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Just ahead of pivotal December vote to raise U.S. interest rates, the Federal Reserve on Wednesday said stubborn inflation remains a thorn in the side of an expanding economy."
-  },
-  {
-   "title": "UK food inflation could hit 5% next year, Bank of England says",
-   "link": "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
-   "source": "The Guardian",
-   "published": "2026-11-25T19:25:57Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Sharp rise expected as cost pressures mount, with experts factoring in energy price cap hike and potential impact of El Niño Food price inflation in the UK could hit 5% next year, the Bank of England has said,…"
-  },
-  {
-   "title": "Why macro investor Raoul Pal says the dollar is the signal to watch for stocks and crypto",
-   "link": "https://www.marketwatch.com/story/why-macro-investor-raoul-pal-says-the-dollar-is-the-signal-to-watch-for-stocks-and-crypto-d36f3c49?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-11-25T19:16:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Real Vision CEO Raoul Pal explains how liquidity moves stocks and crypto, why he does not expect a recession in 2027 and how emotion cost him in 2009"
-  },
-  {
-   "title": "Trump rebuilds tariff wall with new duties on China, Japan and others",
-   "link": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/trump-rebuilds-tariff-wall-with-new-duties-on-china-japan-and-others",
-   "source": "Nikkei Asia",
-   "published": "2026-11-25T18:24:01Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
