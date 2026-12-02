@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-02T15:52:03Z",
- "checked_at": "2026-12-02T15:52:03Z",
+ "updated_at": "2026-12-02T17:57:28Z",
+ "checked_at": "2026-12-02T17:57:28Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Yen falls past 161 to dollar as strong US economy bolsters greenback-buying",
+   "link": "https://asia.nikkei.com/business/markets/currencies/yen-falls-past-161-to-dollar-as-strong-us-economy-bolsters-greenback-buying",
+   "source": "Nikkei Asia",
+   "published": "2026-12-02T17:57:27Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Australia is not in a recession, but there truly is no reason to wish for things to be any worse | Greg Jericho",
    "link": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
@@ -545,26 +556,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "UK inflation may peak at lower rate than BoE forecast, says governor",
-   "link": "https://www.ft.com/content/402e640b-8933-4b3c-bb4c-ce12a7994ac6?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-25T17:55:48Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "But Andrew Bailey refuses to rule out another interest rate increase next month"
-  },
-  {
-   "title": "Upgrade to US GDP figures keeps December rate rise in play for Fed",
-   "link": "https://www.ft.com/content/a1aaf5be-176c-4c4c-99d6-00875f6933f3?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-25T16:07:13Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Bureau of Economic Analysis said economy grew at annualised rate of 4.3% in third quarter, up from initial estimate of 3.4%"
   }
  ]
 }
