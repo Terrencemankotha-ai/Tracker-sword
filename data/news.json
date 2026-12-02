@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T03:26:19Z",
- "checked_at": "2026-12-02T03:26:19Z",
+ "updated_at": "2026-12-02T05:47:29Z",
+ "checked_at": "2026-12-02T05:47:29Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -595,16 +595,6 @@
     "USD"
    ],
    "summary": "Inflation and nominal growth have been way too high for too long, argues Michael Darda. Rather than criticizing the Fed for being hawkish, markets should applaud it and recommend it goes as far as necessary to slow…"
-  },
-  {
-   "title": "Further tightening to come from the ECB to prevent inflation persistence",
-   "link": "https://www.ft.com/content/f805c4ef-be16-4c10-9d62-47a7c6675b5f",
-   "source": "Financial Times",
-   "published": "2026-11-25T05:30:02Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Read the November scenario by the FT’s Monetary Policy Radar team"
   }
  ]
 }
