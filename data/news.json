@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-03T10:19:47Z",
- "checked_at": "2026-12-03T10:19:47Z",
+ "updated_at": "2026-12-03T12:57:22Z",
+ "checked_at": "2026-12-03T12:57:22Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
+   "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-03T12:40:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "“Credit needs to stay calm,” says one strategist. “Otherwise, the Fed becomes the Grinch as it relates to markets.”"
+  },
   {
    "title": "Pablo Hernández de Cos is the right choice for the ECB",
    "link": "https://www.ft.com/content/c97b090e-73ab-4a33-ae3c-a6b73f789077?syn-25a6b1a6=1",
@@ -496,16 +506,6 @@
     "EUR"
    ],
    "summary": "The tail-end of the ECB’s tightening cycle and the fallout of a consequential election in France will provide an early test"
-  },
-  {
-   "title": "430,000 UK homeowners face £500-plus jump in monthly mortgage payments",
-   "link": "https://www.theguardian.com/money/2026/nov/26/430000-uk-homeowners-500-jump-monthly-mortgage-payments-bank-of-england-interest-rates",
-   "source": "The Guardian",
-   "published": "2026-11-26T12:44:46Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Bank of England warns of increases for millions coming off fixed deals over next three years as interest rates rise Business live – latest updates More than 400,000 UK homeowners will face a £500-a-month increase in…"
   }
  ]
 }
