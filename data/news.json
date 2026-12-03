@@ -1,10 +1,50 @@
 {
- "updated_at": "2026-12-03T15:35:17Z",
- "checked_at": "2026-12-03T15:35:17Z",
+ "updated_at": "2026-12-03T17:41:56Z",
+ "checked_at": "2026-12-03T17:41:56Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
+   "link": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
+   "source": "Nikkei Asia",
+   "published": "2026-12-03T17:41:56Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
+   "link": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
+   "source": "Nikkei Asia",
+   "published": "2026-12-03T17:41:56Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+   "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-03T17:36:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance."
+  },
+  {
+   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-03T16:54:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring."
+  },
   {
    "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
@@ -448,6 +488,16 @@
    "summary": ""
   },
   {
+   "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
+   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
+   "source": "CNBC",
+   "published": "2026-11-27T06:50:38Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
+  },
+  {
    "title": "FirstFT: BoE’s Bailey warns of AI threat to encrypted financial data",
    "link": "https://www.ft.com/content/f1669703-4e86-4ab0-b4d8-f43a40cb0294?syn-25a6b1a6=1",
    "source": "Financial Times",
@@ -486,16 +536,6 @@
     "EUR"
    ],
    "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countries Spain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to…"
-  },
-  {
-   "title": "Pablo Hernández de Cos: the ‘consensus-builder’ taking over the ECB",
-   "link": "https://www.ft.com/content/1fda901a-222a-4b3e-8e20-ea80c3fbf1d2?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-26T16:02:36Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Spanish economist is seen as a skilled diplomat with a ‘unique blend of diplomatic finesse and academic rigour’"
   }
  ]
 }
