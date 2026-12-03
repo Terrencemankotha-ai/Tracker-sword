@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T23:59:21Z",
- "checked_at": "2026-12-02T23:59:21Z",
+ "updated_at": "2026-12-03T07:29:58Z",
+ "checked_at": "2026-12-03T07:29:58Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -496,16 +496,6 @@
     "GBP"
    ],
    "summary": "Bank of England warns of increases for millions coming off fixed deals over next three years as interest rates rise Business live – latest updates More than 400,000 UK homeowners will face a £500-a-month increase in…"
-  },
-  {
-   "title": "A Fed tightening to allow subsequent loosening",
-   "link": "https://www.ft.com/content/7283900d-43e6-4d9f-8ecd-d0b975d192dd",
-   "source": "Financial Times",
-   "published": "2026-11-26T05:30:09Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Read the Monetary Policy Radar team’s November scenario for the Federal Reserve"
   }
  ]
 }
