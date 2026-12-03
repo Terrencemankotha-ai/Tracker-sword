@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-03T17:41:56Z",
- "checked_at": "2026-12-03T17:41:56Z",
+ "updated_at": "2026-12-03T19:59:46Z",
+ "checked_at": "2026-12-03T19:59:46Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Australia 'flirting with recession' but some feel they're already in one",
+   "link": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
+   "source": "ABC News (AU)",
+   "published": "2026-12-03T18:00:00Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment. Are these signs of a recession that Australia is about to have?"
+  },
   {
    "title": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
    "link": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
@@ -526,16 +536,6 @@
     "USD"
    ],
    "summary": "US central bank officials face a three-dimensional tussle over inflation, AI and guidance"
-  },
-  {
-   "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president",
-   "link": "https://www.theguardian.com/business/2026/nov/26/spain-pablo-hernandez-de-cos-next-ecb-president",
-   "source": "The Guardian",
-   "published": "2026-11-26T17:50:54Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Former Bank of Spain governor chosen to succeed Christine Lagarde after winning support of EU’s biggest countries Spain’s Pablo Hernández de Cos has been chosen as the next president of the European Central Bank, to…"
   }
  ]
 }
