@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-03T12:57:22Z",
- "checked_at": "2026-12-03T12:57:22Z",
+ "updated_at": "2026-12-03T15:35:17Z",
+ "checked_at": "2026-12-03T15:35:17Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "source": "CNBC",
+   "published": "2026-12-03T14:40:08Z",
+   "codes": [
+    "XAU"
+   ],
+   "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems."
+  },
+  {
+   "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
+   "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-03T13:53:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a “Goldilocks” November jobs report that allows the Fed to…"
+  },
   {
    "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
    "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
@@ -476,36 +496,6 @@
     "EUR"
    ],
    "summary": "Spanish economist is seen as a skilled diplomat with a ‘unique blend of diplomatic finesse and academic rigour’"
-  },
-  {
-   "title": "Hawkish Fed poised to raise rates despite stock market turmoil",
-   "link": "https://www.ft.com/content/3890f725-66dd-4613-8a60-d9e3ea38d25a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-26T14:58:45Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Inflation is top concern for US central bank officials even as tech-led sell-off triggers fears for economy"
-  },
-  {
-   "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-   "source": "CNBC",
-   "published": "2026-11-26T14:20:44Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
-  },
-  {
-   "title": "The new ECB team is set for a baptism of fire",
-   "link": "https://www.ft.com/content/441dbda3-38be-48b9-9603-3b68f1ed3a48",
-   "source": "Financial Times",
-   "published": "2026-11-26T14:11:40Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "The tail-end of the ECB’s tightening cycle and the fallout of a consequential election in France will provide an early test"
   }
  ]
 }
