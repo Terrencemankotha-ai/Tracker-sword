@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-03T21:58:34Z",
- "checked_at": "2026-12-03T21:58:34Z",
+ "updated_at": "2026-12-03T23:52:06Z",
+ "checked_at": "2026-12-03T23:52:06Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan hotel rates reach new high as visitors explore country",
+   "link": "https://asia.nikkei.com/business/travel-leisure/japan-hotel-rates-reach-new-high-as-visitors-explore-country",
+   "source": "Nikkei Asia",
+   "published": "2026-12-03T23:52:06Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
