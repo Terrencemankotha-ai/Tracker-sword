@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-04T13:53:23Z",
- "checked_at": "2026-12-04T13:53:23Z",
+ "updated_at": "2026-12-04T15:13:48Z",
+ "checked_at": "2026-12-04T15:13:48Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "source": "CNBC",
+   "published": "2026-12-04T15:13:17Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus."
+  },
+  {
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T14:59:42Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Economists had expected the economy to add 90,000 in the month."
+  },
+  {
+   "title": "US economy unexpectedly loses 6,000 jobs in November",
+   "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-04T14:51:36Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Report comes ahead of Federal Reserve meeting next week"
+  },
   {
    "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
    "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
