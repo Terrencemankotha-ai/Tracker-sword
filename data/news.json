@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T05:18:10Z",
- "checked_at": "2026-12-04T05:18:10Z",
+ "updated_at": "2026-12-04T06:37:52Z",
+ "checked_at": "2026-12-04T06:37:52Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -526,26 +526,6 @@
     "EUR"
    ],
    "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
-  },
-  {
-   "title": "FirstFT: BoE’s Bailey warns of AI threat to encrypted financial data",
-   "link": "https://www.ft.com/content/f1669703-4e86-4ab0-b4d8-f43a40cb0294?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-27T05:30:19Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Also in today’s newsletter: tech sell-off and Meloni’s rebuke"
-  },
-  {
-   "title": "Bank of England to defy market pricing and stick with gradual tightening",
-   "link": "https://www.ft.com/content/e5d08f5e-3f0a-43af-a6d7-06f2ad93370e",
-   "source": "Financial Times",
-   "published": "2026-11-27T05:30:02Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Read the BoE’s November forecast from the FT’s Monetary Policy Radar team"
   }
  ]
 }
