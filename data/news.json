@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-04T16:36:44Z",
- "checked_at": "2026-12-04T16:36:44Z",
+ "updated_at": "2026-12-04T19:11:44Z",
+ "checked_at": "2026-12-04T19:11:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Treading water",
+   "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+   "source": "Financial Times",
+   "published": "2026-12-04T16:44:29Z",
+   "codes": [
+    "USD",
+    "EUR"
+   ],
+   "summary": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings"
+  },
   {
    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
    "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
