@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T23:52:06Z",
- "checked_at": "2026-12-03T23:52:06Z",
+ "updated_at": "2026-12-04T05:18:10Z",
+ "checked_at": "2026-12-04T05:18:10Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -546,16 +546,6 @@
     "GBP"
    ],
    "summary": "Read the BoE’s November forecast from the FT’s Monetary Policy Radar team"
-  },
-  {
-   "title": "Is the Fed ready for its next fight?",
-   "link": "https://www.ft.com/content/71ffa69f-2a07-44e4-8305-ae5548b89828?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-27T05:00:13Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US central bank officials face a three-dimensional tussle over inflation, AI and guidance"
   }
  ]
 }
