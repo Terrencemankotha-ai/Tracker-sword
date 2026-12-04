@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-04T06:37:52Z",
- "checked_at": "2026-12-04T06:37:52Z",
+ "updated_at": "2026-12-04T08:35:59Z",
+ "checked_at": "2026-12-04T08:35:59Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-04T08:35:05Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news Bitcoin dips to lowest level in two years after encryption warnings stoke fear Boris Vujčić, Vice-President of the European Central Bank, is calling on…"
+  },
   {
    "title": "Japan hotel rates reach new high as visitors explore country",
    "link": "https://asia.nikkei.com/business/travel-leisure/japan-hotel-rates-reach-new-high-as-visitors-explore-country",
@@ -506,26 +516,6 @@
     "USD"
    ],
    "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh."
-  },
-  {
-   "title": "Australian LNG exporters must reserve some supply to lower domestic prices",
-   "link": "https://asia.nikkei.com/business/energy/australian-lng-exporters-must-reserve-some-supply-to-lower-domestic-prices",
-   "source": "Nikkei Asia",
-   "published": "2026-11-27T07:23:49Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
-   "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-   "source": "CNBC",
-   "published": "2026-11-27T06:50:38Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year."
   }
  ]
 }
