@@ -1,10 +1,31 @@
 {
- "updated_at": "2026-12-04T11:04:18Z",
- "checked_at": "2026-12-04T11:04:18Z",
+ "updated_at": "2026-12-04T13:53:23Z",
+ "checked_at": "2026-12-04T13:53:23Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
+   "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-04T13:31:00Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027."
+  },
+  {
+   "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+   "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-04T12:34:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Get ready for the jobs report as another blow may have landed on the AI trade."
+  },
   {
    "title": "OECD upgrades UK growth outlook but says inflation risks remain",
    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
@@ -526,16 +547,6 @@
     "GBP"
    ],
    "summary": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the deal Selling your home is always a big task, but when the headlines are telling you prices are…"
-  },
-  {
-   "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-   "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-   "source": "CNBC",
-   "published": "2026-11-27T13:29:43Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh."
   }
  ]
 }
