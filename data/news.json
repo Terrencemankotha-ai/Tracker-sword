@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-04T15:13:48Z",
- "checked_at": "2026-12-04T15:13:48Z",
+ "updated_at": "2026-12-04T16:36:44Z",
+ "checked_at": "2026-12-04T16:36:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-04T16:16:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”"
+  },
   {
    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
    "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
