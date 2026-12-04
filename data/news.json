@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-04T08:35:59Z",
- "checked_at": "2026-12-04T08:35:59Z",
+ "updated_at": "2026-12-04T11:04:18Z",
+ "checked_at": "2026-12-04T11:04:18Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-04T10:51:22Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
+  },
+  {
+   "title": "UK’s growth upgraded most of any G7 country",
+   "link": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-04T10:00:04Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "OECD now expects GDP to expand 1.6% this year despite Iran war"
+  },
   {
    "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
