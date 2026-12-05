@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-05T07:53:36Z",
- "checked_at": "2026-12-05T07:53:36Z",
+ "updated_at": "2026-12-05T11:57:00Z",
+ "checked_at": "2026-12-05T11:57:00Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+   "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+   "source": "The Guardian",
+   "published": "2026-12-05T11:00:24Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they…"
+  },
   {
    "title": "Treading water",
    "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
