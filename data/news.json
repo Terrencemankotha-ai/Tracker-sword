@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-06T14:08:03Z",
- "checked_at": "2026-12-06T14:08:03Z",
+ "updated_at": "2026-12-06T19:33:37Z",
+ "checked_at": "2026-12-06T19:33:37Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Washington the focus with Fed rate decision and shutdown threat",
+   "link": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-06T18:15:09Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates"
+  },
   {
    "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
    "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
@@ -598,16 +608,6 @@
     "USD"
    ],
    "summary": "And end the Fed’s habit of favouring Wall Street over Main Street"
-  },
-  {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "source": "CNBC",
-   "published": "2026-11-30T01:56:07Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025."
   }
  ]
 }
