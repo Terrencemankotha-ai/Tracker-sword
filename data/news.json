@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-06T05:09:29Z",
- "checked_at": "2026-12-06T05:09:29Z",
+ "updated_at": "2026-12-06T13:02:13Z",
+ "checked_at": "2026-12-06T13:02:13Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-06T13:00:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet."
+  },
   {
    "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
    "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
@@ -598,16 +608,6 @@
     "USD"
    ],
    "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates."
-  },
-  {
-   "title": "The new ECB team could quickly be tested",
-   "link": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-29T12:11:05Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Pablo Hernández de Cos and his colleagues have no time to be complacent"
   }
  ]
 }
