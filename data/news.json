@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-06T13:02:13Z",
- "checked_at": "2026-12-06T13:02:13Z",
+ "updated_at": "2026-12-06T14:08:03Z",
+ "checked_at": "2026-12-06T14:08:03Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+   "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-06T14:00:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates."
+  },
   {
    "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
    "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
@@ -14,6 +24,26 @@
     "USD"
    ],
    "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet."
+  },
+  {
+   "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
+   "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-06T12:00:07Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Market Questions is the FT’s guide to the week ahead"
+  },
+  {
+   "title": "The US Fed should hold its nerve on inflation",
+   "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-06T12:00:07Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "But rate-setters need to be increasingly wary of aggravating market ructions"
   },
   {
    "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
@@ -578,36 +608,6 @@
     "JPY"
    ],
    "summary": "Should the metric reach 3%, it will be the highest core inflation that Japan has seen since November 2025."
-  },
-  {
-   "title": "Japan's regional banks roiled by rising rates after three-decade lull",
-   "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-regional-banks-roiled-by-rising-rates-after-three-decade-lull",
-   "source": "Nikkei Asia",
-   "published": "2026-11-29T21:53:38Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Household spending slows as budgets feel pain of five rate rises — as it happened",
-   "link": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
-   "source": "ABC News (AU)",
-   "published": "2026-11-29T19:52:42Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The monthly household spending indicator from the Australian Bureau of Statistics was softer than expected this month, rising only 0.1 per cent in October to $84.3 billion. Follow the day's events and insights from…"
-  },
-  {
-   "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-   "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-11-29T14:00:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates."
   }
  ]
 }
