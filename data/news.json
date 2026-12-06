@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-05T21:26:17Z",
- "checked_at": "2026-12-05T21:26:17Z",
+ "updated_at": "2026-12-06T05:09:29Z",
+ "checked_at": "2026-12-06T05:09:29Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+   "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-06T05:00:07Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge"
+  },
   {
    "title": "RBA FOI documents reveal financial contagion fears",
    "link": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
@@ -598,16 +608,6 @@
     "EUR"
    ],
    "summary": "Pablo Hernández de Cos and his colleagues have no time to be complacent"
-  },
-  {
-   "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
-   "link": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
-   "source": "The Guardian",
-   "published": "2026-11-29T11:26:44Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Impact of rising energy prices and mortgage rates could eventually be felt in wider economy as people become less productive and more fearful of change Last week’s bleak news of a 26% rise in the energy price cap in…"
   }
  ]
 }
