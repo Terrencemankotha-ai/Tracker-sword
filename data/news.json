@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-06T20:28:19Z",
- "checked_at": "2026-12-06T20:28:19Z",
+ "updated_at": "2026-12-07T01:58:50Z",
+ "checked_at": "2026-12-07T01:58:50Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
+   "link": "https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers",
+   "source": "Nikkei Asia",
+   "published": "2026-12-07T01:58:49Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Washington the focus with Fed rate decision and shutdown threat",
    "link": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
@@ -598,16 +608,6 @@
     "XAU"
    ],
    "summary": "Also in today’s newsletter: petrol prices and illicit gold trade"
-  },
-  {
-   "title": "Nearly half of BoE policymakers to leave within a week next year",
-   "link": "https://www.ft.com/content/2a9b2a1e-f109-4672-befe-0c26fc05d120?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-11-30T05:00:26Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Alan Taylor will not seek a second term, central bank says, meaning four of its nine members will change in 2027"
   }
  ]
 }
