@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-07T17:37:29Z",
- "checked_at": "2026-12-07T17:37:29Z",
+ "updated_at": "2026-12-07T22:05:51Z",
+ "checked_at": "2026-12-07T22:05:51Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "source": "CNBC",
+   "published": "2026-12-07T20:42:19Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
+  },
   {
    "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
    "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
@@ -597,16 +607,6 @@
     "USD"
    ],
    "summary": "2018 redux?"
-  },
-  {
-   "title": "Worthwhile Canadian core inflation initiative",
-   "link": "https://www.ft.com/content/9925a7f5-6b8e-42fe-8d37-d0221a12548d",
-   "source": "Financial Times",
-   "published": "2026-12-01T05:30:08Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The US Federal Reserve should not just follow its counterpart to the north in measuring underlying inflation but go further"
   }
  ]
 }
