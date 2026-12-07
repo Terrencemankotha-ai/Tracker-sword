@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-07T05:51:05Z",
- "checked_at": "2026-12-07T05:51:05Z",
+ "updated_at": "2026-12-07T07:41:44Z",
+ "checked_at": "2026-12-07T07:41:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-07T07:37:56Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month House prices in the capital are more than 5% below their record high, Lloyds reports. It says…"
+  },
   {
    "title": "FirstFT: Israel’s Eisenkot says he can form government",
    "link": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
@@ -598,16 +608,6 @@
     "AUD"
    ],
    "summary": "Australia's biggest downturn in property prices in records dating back to the 1980s has hit, and economists and real estate agents expect further house price falls into next year."
-  },
-  {
-   "title": "The Fed should kill calendar-based forecasting, not forward guidance",
-   "link": "https://www.ft.com/content/1d0dff2f-f066-45b0-8443-7b27dfc2c7a2",
-   "source": "Financial Times",
-   "published": "2026-11-30T12:43:38Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Ending the central bank’s seasonal affective disorder"
   }
  ]
 }
