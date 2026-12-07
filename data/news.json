@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-07T16:16:12Z",
- "checked_at": "2026-12-07T16:16:12Z",
+ "updated_at": "2026-12-07T17:37:29Z",
+ "checked_at": "2026-12-07T17:37:29Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+   "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-07T16:20:11Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments."
+  },
   {
    "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
    "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
@@ -597,16 +607,6 @@
     "USD"
    ],
    "summary": "The US Federal Reserve should not just follow its counterpart to the north in measuring underlying inflation but go further"
-  },
-  {
-   "title": "France says the US is ready to lower champagne tariffs",
-   "link": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-01T05:00:38Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Trade minister Nicolas Forissier tells journalists that Washington is ‘starting to move’ on reducing the 10% rate"
   }
  ]
 }
