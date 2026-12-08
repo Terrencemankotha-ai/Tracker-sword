@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-08T06:39:29Z",
- "checked_at": "2026-12-08T06:39:29Z",
+ "updated_at": "2026-12-08T09:49:45Z",
+ "checked_at": "2026-12-08T09:49:45Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-08T09:44:38Z",
+   "codes": [
+    "USD",
+    "GBP"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the…"
+  },
   {
    "title": "Korean won strengthens against dollar, yen on rising chip exports",
    "link": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
@@ -597,16 +608,6 @@
     "EUR"
    ],
    "summary": "European Central Bank president’s appointment ends period of leadership uncertainty at body behind elite conference"
-  },
-  {
-   "title": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
-   "link": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-   "source": "The Guardian",
-   "published": "2026-12-01T09:42:05Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding,…"
   }
  ]
 }
