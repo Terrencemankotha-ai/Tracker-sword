@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-08T13:53:39Z",
- "checked_at": "2026-12-08T13:53:39Z",
+ "updated_at": "2026-12-08T16:41:14Z",
+ "checked_at": "2026-12-08T16:41:14Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+   "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-08T15:18:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said."
+  },
   {
    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
