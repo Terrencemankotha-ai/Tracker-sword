@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T11:04:10Z",
- "checked_at": "2026-12-08T11:04:10Z",
+ "updated_at": "2026-12-08T12:11:00Z",
+ "checked_at": "2026-12-08T12:11:00Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -588,16 +588,6 @@
     "EUR"
    ],
    "summary": "Falling energy prices contributed heavily to 0.6% month-on-month decline in overall HICP"
-  },
-  {
-   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-   "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-   "source": "CNBC",
-   "published": "2026-12-01T11:23:18Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
   }
  ]
 }
