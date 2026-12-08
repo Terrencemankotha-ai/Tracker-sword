@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-08T16:41:14Z",
- "checked_at": "2026-12-08T16:41:14Z",
+ "updated_at": "2026-12-08T19:05:44Z",
+ "checked_at": "2026-12-08T19:05:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Borrowers pay an extra $68m a day after year of rate hikes",
+   "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
+   "source": "ABC News (AU)",
+   "published": "2026-12-08T18:00:00Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
+  },
   {
    "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
    "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
