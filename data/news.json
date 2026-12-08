@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-08T04:11:40Z",
- "checked_at": "2026-12-08T04:11:40Z",
+ "updated_at": "2026-12-08T06:39:29Z",
+ "checked_at": "2026-12-08T06:39:29Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Korean won strengthens against dollar, yen on rising chip exports",
+   "link": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+   "source": "Nikkei Asia",
+   "published": "2026-12-08T06:39:28Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Breaking: RBA board leaves cash rate on hold in unanimous decision",
    "link": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
@@ -597,16 +607,6 @@
     "GBP"
    ],
    "summary": "Figure above £60.6bn in 1984 and comes after Labour under Starmer slashed aid to expand military funding UK defence spending has already exceeded its cold war peak after Labour slashed aid to expand military funding,…"
-  },
-  {
-   "title": "RBA governor warns of more pain to bring inflation down",
-   "link": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244",
-   "source": "ABC News (AU)",
-   "published": "2026-12-01T09:15:57Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "RBA governor Michelle Bullock says interest rates are already weighing on the economy, but with risks on inflation and unemployment, the central bank must remain \"agile\" and be ready to change course."
   }
  ]
 }
