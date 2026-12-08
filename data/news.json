@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T22:33:43Z",
- "checked_at": "2026-12-08T22:33:43Z",
+ "updated_at": "2026-12-08T23:37:21Z",
+ "checked_at": "2026-12-08T23:37:21Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -578,16 +578,6 @@
     "AUD"
    ],
    "summary": "A group of shareholders who took on the Commonwealth Bank have lost a High Court challenge for damages over inflated share prices."
-  },
-  {
-   "title": "BoE needs a broader range of experience on rate-setting panel, say economists",
-   "link": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-01T23:28:14Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry"
   }
  ]
 }
