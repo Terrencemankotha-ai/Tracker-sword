@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T20:14:35Z",
- "checked_at": "2026-12-08T20:14:35Z",
+ "updated_at": "2026-12-08T21:29:03Z",
+ "checked_at": "2026-12-08T21:29:03Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -588,16 +588,6 @@
     "USD"
    ],
    "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy."
-  },
-  {
-   "title": "Australia urges US to avoid tariffs on lamb imports",
-   "link": "https://www.abc.net.au/news/2026-12-02/us-government-urged-drop-lamb-import-tariff-australia/107449956",
-   "source": "ABC News (AU)",
-   "published": "2026-12-01T20:55:25Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Australia's ambassador says any restriction on imports would push up prices for lamb meat in the US and risk damaging the growing popularity of the protein amongst local consumers."
   }
  ]
 }
