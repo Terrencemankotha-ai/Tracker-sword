@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-08T21:29:03Z",
- "checked_at": "2026-12-08T21:29:03Z",
+ "updated_at": "2026-12-08T22:33:43Z",
+ "checked_at": "2026-12-08T22:33:43Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+   "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-08T22:06:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative."
+  },
   {
    "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
    "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
@@ -578,16 +588,6 @@
     "GBP"
    ],
    "summary": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry"
-  },
-  {
-   "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-   "link": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-01T22:22:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Oil and Treasury yields are rising together again. That could be good news for the economy."
   }
  ]
 }
