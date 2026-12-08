@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-08T09:49:45Z",
- "checked_at": "2026-12-08T09:49:45Z",
+ "updated_at": "2026-12-08T11:04:10Z",
+ "checked_at": "2026-12-08T11:04:10Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Pay growth supports Bank of Japan’s quarterly tightening schedule",
+   "link": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
+   "source": "Financial Times",
+   "published": "2026-12-08T10:19:21Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Real wage growth has been positive every month of this year"
+  },
+  {
+   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "source": "CNBC",
+   "published": "2026-12-08T10:00:01Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
+  },
   {
    "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
@@ -578,36 +598,6 @@
     "EUR"
    ],
    "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war."
-  },
-  {
-   "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-   "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-01T10:50:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "As the market rallies, the central bank is more likely to focus on the U.S. inflation problem"
-  },
-  {
-   "title": "Eurozone inflation eases to 3.7% in November",
-   "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-01T10:43:20Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Consumer price growth remains far above the ECB’s 2% target"
-  },
-  {
-   "title": "Lagarde set to be named World Economic Forum chair",
-   "link": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-01T10:35:30Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "European Central Bank president’s appointment ends period of leadership uncertainty at body behind elite conference"
   }
  ]
 }
