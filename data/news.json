@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-08T19:05:44Z",
- "checked_at": "2026-12-08T19:05:44Z",
+ "updated_at": "2026-12-08T20:14:35Z",
+ "checked_at": "2026-12-08T20:14:35Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
+   "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-08T19:43:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not…"
+  },
   {
    "title": "Borrowers pay an extra $68m a day after year of rate hikes",
    "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
