@@ -1,10 +1,50 @@
 {
- "updated_at": "2026-12-09T21:44:51Z",
- "checked_at": "2026-12-09T21:44:51Z",
+ "updated_at": "2026-12-09T23:15:12Z",
+ "checked_at": "2026-12-09T23:15:12Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "source": "CNBC",
+   "published": "2026-12-09T22:59:12Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
+  },
+  {
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "source": "CNBC",
+   "published": "2026-12-09T22:10:57Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase"
+  },
+  {
+   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-09T22:10:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months."
+  },
+  {
+   "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+   "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T21:48:49Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
+  },
   {
    "title": "Yen hits 4-month low against dollar after Fed rate hike",
    "link": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
@@ -529,6 +569,17 @@
    "summary": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings"
   },
   {
+   "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-04T16:43:55Z",
+   "codes": [
+    "USD",
+    "GBP"
+   ],
+   "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market…"
+  },
+  {
    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
    "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -557,57 +608,6 @@
     "USD"
    ],
    "summary": "Economists had expected the economy to add 90,000 in the month."
-  },
-  {
-   "title": "US economy unexpectedly loses 6,000 jobs in November",
-   "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-04T14:51:36Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Report comes ahead of Federal Reserve meeting next week"
-  },
-  {
-   "title": "Bond yields are flashing the warning that preceded the 2008 crash and Japan’s real-estate bust, says Bank of America strategist",
-   "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-04T13:31:00Z",
-   "codes": [
-    "USD",
-    "JPY"
-   ],
-   "summary": "Michael Hartnett wants to see the Fed’s tightening cycle completed and positioning flushed out completely before pivoting to a bullish, pro-cyclical portfolio toward the end of the first half of the 2027."
-  },
-  {
-   "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-   "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-04T12:34:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Get ready for the jobs report as another blow may have landed on the AI trade."
-  },
-  {
-   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T10:51:22Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year."
-  },
-  {
-   "title": "UK’s growth upgraded most of any G7 country",
-   "link": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-04T10:00:04Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "OECD now expects GDP to expand 1.6% this year despite Iran war"
   }
  ]
 }
