@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-09T00:41:40Z",
- "checked_at": "2026-12-09T00:41:40Z",
+ "updated_at": "2026-12-09T02:23:47Z",
+ "checked_at": "2026-12-09T02:23:47Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan IPO market slumps as 70% of listings trade below offer prices",
+   "link": "https://asia.nikkei.com/business/markets/japan-ipo-market-slumps-as-70-of-listings-trade-below-offer-prices",
+   "source": "Nikkei Asia",
+   "published": "2026-12-09T02:23:47Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "source": "CNBC",
+   "published": "2026-12-09T01:48:55Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation."
+  },
   {
    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
    "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
@@ -548,26 +568,6 @@
     "AUD"
    ],
    "summary": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the…"
-  },
-  {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "source": "CNBC",
-   "published": "2026-12-02T01:15:17Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
-  },
-  {
-   "title": "Australia GDP expands 0.3% in third quarter as wage growth slows",
-   "link": "https://asia.nikkei.com/economy/australia-gdp-expands-0.3-in-third-quarter-as-wage-growth-slows",
-   "source": "Nikkei Asia",
-   "published": "2026-12-02T00:45:24Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": ""
   }
  ]
 }

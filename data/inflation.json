@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T00:41:39Z",
- "checked_at": "2026-12-09T00:41:39Z",
+ "updated_at": "2026-12-09T02:23:46Z",
+ "checked_at": "2026-12-09T02:23:46Z",
  "latest": [
   {
    "code": "USD",
@@ -211,7 +211,6 @@
   }
  ],
  "problems": [
-  "EUR primary: https://data-api.ecb.europa.eu/service/data/ICP/M.U2.N.XEF000.4.ANR?format=csvdata&lastNObservations=14: HTTP Error 503: Service Temporarily Unavailable",
   "AUD primary is behind (2025-09); using OECD (2026-10)"
  ],
  "policy": {
