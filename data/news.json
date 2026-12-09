@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-09T03:59:30Z",
- "checked_at": "2026-12-09T03:59:30Z",
+ "updated_at": "2026-12-09T05:39:13Z",
+ "checked_at": "2026-12-09T05:39:13Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+   "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T04:51:58Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House"
+  },
+  {
+   "title": "Surging dollar hits lucrative carry trades",
+   "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T04:00:02Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies"
+  },
   {
    "title": "Japan IPO market slumps as 70% of listings trade below offer prices",
    "link": "https://asia.nikkei.com/business/markets/japan-ipo-market-slumps-as-70-of-listings-trade-below-offer-prices",
