@@ -1,10 +1,61 @@
 {
- "updated_at": "2026-12-09T20:25:48Z",
- "checked_at": "2026-12-09T20:25:48Z",
+ "updated_at": "2026-12-09T21:44:51Z",
+ "checked_at": "2026-12-09T21:44:51Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Yen hits 4-month low against dollar after Fed rate hike",
+   "link": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
+   "source": "Nikkei Asia",
+   "published": "2026-12-09T21:44:51Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+   "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T21:33:55Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Also in today’s newsletter: Hong Kong passes ‘game-changing’ tax cuts and Trump media group’s $2.5bn bitcoin bet unravels"
+  },
+  {
+   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-09T21:23:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control."
+  },
+  {
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T21:02:37Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+  },
+  {
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "source": "CNBC",
+   "published": "2026-12-09T20:57:44Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path."
+  },
   {
    "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
    "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
@@ -557,56 +608,6 @@
     "GBP"
    ],
    "summary": "OECD now expects GDP to expand 1.6% this year despite Iran war"
-  },
-  {
-   "title": "Stocks hit as OpenAI ‘missing revenue targets’, and encryption fears hurt bitcoin – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-04T08:35:05Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news Bitcoin dips to lowest level in two years after encryption warnings stoke fear Boris Vujčić, Vice-President of the European Central Bank, is calling on…"
-  },
-  {
-   "title": "Japan hotel rates reach new high as visitors explore country",
-   "link": "https://asia.nikkei.com/business/travel-leisure/japan-hotel-rates-reach-new-high-as-visitors-explore-country",
-   "source": "Nikkei Asia",
-   "published": "2026-12-03T23:52:06Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "source": "CNBC",
-   "published": "2026-12-03T21:13:49Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Trump said the pair discussed the economy and the labor market."
-  },
-  {
-   "title": "Australia 'flirting with recession' but some feel they're already in one",
-   "link": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834",
-   "source": "ABC News (AU)",
-   "published": "2026-12-03T18:00:00Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "As the economy slows, workers and businesses are already feeling the burden of higher interest rates, inflation and unemployment. Are these signs of a recession that Australia is about to have?"
-  },
-  {
-   "title": "Japan seeks to double corporate bonds to $1.9tn in move beyond bank lending",
-   "link": "https://asia.nikkei.com/business/markets/bonds/japan-seeks-to-double-corporate-bonds-to-1.9tn-in-move-beyond-bank-lending",
-   "source": "Nikkei Asia",
-   "published": "2026-12-03T17:41:56Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
