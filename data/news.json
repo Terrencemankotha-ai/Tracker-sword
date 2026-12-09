@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T23:37:21Z",
- "checked_at": "2026-12-08T23:37:21Z",
+ "updated_at": "2026-12-09T00:41:40Z",
+ "checked_at": "2026-12-09T00:41:40Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -568,16 +568,6 @@
     "AUD"
    ],
    "summary": ""
-  },
-  {
-   "title": "Shareholders who took on Australia's biggest bank lose High Court challenge",
-   "link": "https://www.abc.net.au/news/2026-12-02/commonwealth-bank-shareholders-lose-high-court-challenge/107450176",
-   "source": "ABC News (AU)",
-   "published": "2026-12-02T00:12:43Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "A group of shareholders who took on the Commonwealth Bank have lost a High Court challenge for damages over inflated share prices."
   }
  ]
 }
