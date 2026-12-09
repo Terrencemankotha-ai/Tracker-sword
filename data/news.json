@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T02:23:47Z",
- "checked_at": "2026-12-09T02:23:47Z",
+ "updated_at": "2026-12-09T03:59:30Z",
+ "checked_at": "2026-12-09T03:59:30Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -568,6 +568,16 @@
     "AUD"
    ],
    "summary": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the…"
+  },
+  {
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "source": "CNBC",
+   "published": "2026-12-02T08:28:24Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
   }
  ]
 }
