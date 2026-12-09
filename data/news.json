@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-09T17:36:39Z",
- "checked_at": "2026-12-09T17:36:39Z",
+ "updated_at": "2026-12-09T18:43:50Z",
+ "checked_at": "2026-12-09T18:43:50Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Fed expected to raise interest rates",
+   "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T17:59:42Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs"
+  },
   {
    "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
    "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
@@ -597,16 +607,6 @@
     "XAU"
    ],
    "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems."
-  },
-  {
-   "title": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-   "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-03T13:53:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The U.S. stock market has rebounded after a huge selloff and the economy is growing at a surprisingly fast pace. Now the Federal Reserve would like to see a “Goldilocks” November jobs report that allows the Fed to…"
   }
  ]
 }
