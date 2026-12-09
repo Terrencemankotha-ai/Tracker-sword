@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-09T13:41:38Z",
- "checked_at": "2026-12-09T13:41:38Z",
+ "updated_at": "2026-12-09T15:45:49Z",
+ "checked_at": "2026-12-09T15:45:49Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T15:05:02Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
+  },
   {
    "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
@@ -597,16 +607,6 @@
     "EUR"
    ],
    "summary": "Incoming central bank president will face multiple challenges from the start"
-  },
-  {
-   "title": "Japan's retail government bond sales soar as market set to widen",
-   "link": "https://asia.nikkei.com/business/markets/bonds/japan-s-retail-government-bond-sales-soar-as-market-set-to-widen",
-   "source": "Nikkei Asia",
-   "published": "2026-12-02T22:00:21Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
