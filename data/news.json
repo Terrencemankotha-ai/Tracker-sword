@@ -1,10 +1,50 @@
 {
- "updated_at": "2026-12-09T18:43:50Z",
- "checked_at": "2026-12-09T18:43:50Z",
+ "updated_at": "2026-12-09T20:25:48Z",
+ "checked_at": "2026-12-09T20:25:48Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+   "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+   "source": "Financial Times",
+   "published": "2026-12-09T19:22:39Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Further tightening ahead as Fed releases hawkish projections for next year"
+  },
+  {
+   "title": "Here is what changed in the new Fed statement",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "source": "CNBC",
+   "published": "2026-12-09T19:17:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October."
+  },
+  {
+   "title": "US Federal Reserve raises rates by a quarter of a percentage point",
+   "link": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
+   "source": "ABC News (AU)",
+   "published": "2026-12-09T19:16:10Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation."
+  },
+  {
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-09T19:12:42Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
+  },
   {
    "title": "Fed expected to raise interest rates",
    "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
@@ -567,46 +607,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Japan, US finance chiefs affirm currency vigilance as yen weakens",
-   "link": "https://asia.nikkei.com/business/markets/currencies/japan-us-finance-chiefs-affirm-currency-vigilance-as-yen-weakens",
-   "source": "Nikkei Asia",
-   "published": "2026-12-03T17:41:56Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-   "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-03T17:36:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S&P 500 hides much deeper losses in the average stock and how to rebalance."
-  },
-  {
-   "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-03T16:54:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring."
-  },
-  {
-   "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "source": "CNBC",
-   "published": "2026-12-03T14:40:08Z",
-   "codes": [
-    "XAU"
-   ],
-   "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems."
   }
  ]
 }
