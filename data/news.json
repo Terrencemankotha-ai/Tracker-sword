@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-09T05:39:13Z",
- "checked_at": "2026-12-09T05:39:13Z",
+ "updated_at": "2026-12-09T09:58:37Z",
+ "checked_at": "2026-12-09T09:58:37Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+   "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+   "source": "The Guardian",
+   "published": "2026-12-09T09:38:34Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Reports say Natalie Harp contacted members of central bank’s board days before vote when rise is expected An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the…"
+  },
+  {
+   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-09T09:19:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
+  },
   {
    "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
    "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
@@ -588,16 +608,6 @@
     "AUD"
    ],
    "summary": "A slower economy with higher unemployment will only lead to more pain for no gain Get our breaking news email , free app or daily news podcast The September quarter GDP figures released on Wednesday showed the…"
-  },
-  {
-   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-   "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-   "source": "CNBC",
-   "published": "2026-12-02T08:28:24Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation."
   }
  ]
 }
