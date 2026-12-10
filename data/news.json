@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-10T20:33:53Z",
- "checked_at": "2026-12-10T20:33:53Z",
+ "updated_at": "2026-12-10T21:57:01Z",
+ "checked_at": "2026-12-10T21:57:01Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T21:39:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline."
+  },
   {
    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
    "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
@@ -596,16 +606,6 @@
     "USD"
    ],
    "summary": "Also in today’s newsletter: Fed rate rises expected and the cost of money"
-  },
-  {
-   "title": "Economists expect back-to-back rate hikes from Fed, FT poll shows",
-   "link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-07T05:00:25Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week"
   }
  ]
 }
