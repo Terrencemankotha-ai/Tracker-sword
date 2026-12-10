@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-10T06:53:15Z",
- "checked_at": "2026-12-10T06:53:15Z",
+ "updated_at": "2026-12-10T09:17:05Z",
+ "checked_at": "2026-12-10T09:17:05Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
+   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
+   "source": "Nikkei Asia",
+   "published": "2026-12-10T09:17:04Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "BOJ to raise its policy rate to 1.5% next week",
    "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
@@ -598,16 +608,6 @@
     "USD"
    ],
    "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”"
-  },
-  {
-   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "source": "CNBC",
-   "published": "2026-12-04T15:13:17Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus."
   }
  ]
 }
