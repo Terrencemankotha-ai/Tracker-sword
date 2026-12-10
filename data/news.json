@@ -1,10 +1,60 @@
 {
- "updated_at": "2026-12-10T13:12:42Z",
- "checked_at": "2026-12-10T13:12:42Z",
+ "updated_at": "2026-12-10T15:24:23Z",
+ "checked_at": "2026-12-10T15:24:23Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "US inflation held steady at 3.7% in November",
+   "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-10T14:59:29Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Persistent price pressures bolster bets on further interest rate increases by Federal Reserve"
+  },
+  {
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "published": "2026-12-10T14:38:40Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast."
+  },
+  {
+   "title": "US inflation steady at 3.7% - here's what is happening with prices",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-10T14:37:50Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "US inflation eased slightly in November due to lower petrol prices."
+  },
+  {
+   "title": "Fed ignores Trump’s demands for deep rate cuts",
+   "link": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-10T14:00:09Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Also in today’s newsletter, US budget watchdog chief warns of reckoning over ballooning debt"
+  },
+  {
+   "title": "US inflation remains stubbornly high as consumer prices rise",
+   "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+   "source": "The Guardian",
+   "published": "2026-12-10T13:47:09Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Economy saw annual inflation increase to 3.7% as war on Iran has caused energy prices to spike Inflation in the US remained stubbornly elevated in November, increasing to an annual rate of 3.7% as energy prices…"
+  },
   {
    "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
    "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
@@ -556,56 +606,6 @@
     "USD"
    ],
    "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates."
-  },
-  {
-   "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-   "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-06T13:00:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet."
-  },
-  {
-   "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-   "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-06T12:00:07Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Market Questions is the FT’s guide to the week ahead"
-  },
-  {
-   "title": "The US Fed should hold its nerve on inflation",
-   "link": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-06T12:00:07Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "But rate-setters need to be increasingly wary of aggravating market ructions"
-  },
-  {
-   "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
-   "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-06T05:00:07Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge"
-  },
-  {
-   "title": "RBA FOI documents reveal financial contagion fears",
-   "link": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
-   "source": "ABC News (AU)",
-   "published": "2026-12-05T18:00:00Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "In a heavily redacted 153-page document obtained by the ABC, the Reserve Bank has highlighted its concerns about threats posed by private credit."
   }
  ]
 }

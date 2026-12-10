@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-10T13:12:40Z",
- "checked_at": "2026-12-10T13:12:40Z",
+ "updated_at": "2026-12-10T15:24:21Z",
+ "checked_at": "2026-12-10T15:24:21Z",
  "latest": [
   {
    "code": "USD",
    "economy": "United States",
    "measure": "CPI-U, all items",
-   "period": "2026-10",
-   "headline": 4.0,
-   "previous": 3.7,
-   "core": 2.8,
+   "period": "2026-11",
+   "headline": 3.7,
+   "previous": 4.0,
+   "core": 2.9,
    "core_label": "Core CPI (ex food & energy)",
    "target_low": 2.0,
    "target_high": 2.0,
    "target_note": "Fed 2% (PCE measure)",
-   "released": "2026-11-14",
-   "next_release": "2026-12-14",
-   "next_period": "2026-11",
+   "released": "2026-12-10",
+   "next_release": "2027-01-10",
+   "next_period": "2026-12",
    "agency": "US Bureau of Labor Statistics",
    "source_url": "https://www.bls.gov/cpi/",
    "status": "Final",
@@ -126,7 +126,8 @@
    "2026-07": 3.4,
    "2026-08": 3.4,
    "2026-09": 3.7,
-   "2026-10": 4.0
+   "2026-10": 4.0,
+   "2026-11": 3.7
   },
   "EUR": {
    "2025-11": 2.1,
@@ -208,6 +209,13 @@
    "period": "2026-10",
    "headline": 4.9,
    "msg": "AUD 2026-10: 4.9%"
+  },
+  {
+   "at": "2026-12-10T15:24:17Z",
+   "code": "USD",
+   "period": "2026-11",
+   "headline": 3.7,
+   "msg": "USD 2026-11: 3.7%"
   }
  ],
  "problems": [
