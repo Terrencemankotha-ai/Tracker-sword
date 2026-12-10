@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-09T23:15:12Z",
- "checked_at": "2026-12-09T23:15:12Z",
+ "updated_at": "2026-12-10T06:53:15Z",
+ "checked_at": "2026-12-10T06:53:15Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "BOJ to raise its policy rate to 1.5% next week",
+   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
+   "source": "Nikkei Asia",
+   "published": "2026-12-10T06:53:14Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
@@ -598,16 +608,6 @@
     "USD"
    ],
    "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus."
-  },
-  {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-04T14:59:42Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Economists had expected the economy to add 90,000 in the month."
   }
  ]
 }
