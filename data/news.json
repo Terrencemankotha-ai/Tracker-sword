@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-10T09:17:05Z",
- "checked_at": "2026-12-10T09:17:05Z",
+ "updated_at": "2026-12-10T11:15:44Z",
+ "checked_at": "2026-12-10T11:15:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T10:42:00Z",
+   "codes": [
+    "XAU"
+   ],
+   "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists."
+  },
+  {
+   "title": "Modest recovery in UK housing market expected in 2027",
+   "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
+   "source": "The Guardian",
+   "published": "2026-12-10T10:34:45Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher…"
+  },
+  {
+   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T10:09:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate…"
+  },
   {
    "title": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
    "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
@@ -576,38 +606,6 @@
     "GBP"
    ],
    "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they…"
-  },
-  {
-   "title": "Treading water",
-   "link": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
-   "source": "Financial Times",
-   "published": "2026-12-04T16:44:29Z",
-   "codes": [
-    "USD",
-    "EUR"
-   ],
-   "summary": "This week’s data will not deter the Fed and ECB from delivering well-signposted rate rises at their December meetings"
-  },
-  {
-   "title": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-04T16:43:55Z",
-   "codes": [
-    "USD",
-    "GBP"
-   ],
-   "summary": "London’s blue-chip share index has hit a new peak, as investors seek out ‘old economy’ stocks London’s FTSE 100 breaks through 11,000-point barrier for first time World’s economy faces threat of AI-driven market…"
-  },
-  {
-   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-04T16:16:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”"
   }
  ]
 }
