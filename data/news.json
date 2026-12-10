@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-10T15:24:23Z",
- "checked_at": "2026-12-10T15:24:23Z",
+ "updated_at": "2026-12-10T17:10:35Z",
+ "checked_at": "2026-12-10T17:10:35Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Stocks slide and dollar surges after Fed signals further rate rises",
+   "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-10T16:30:11Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation"
+  },
+  {
+   "title": "November inflation data underpins Fed’s hawkish shift",
+   "link": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
+   "source": "Financial Times",
+   "published": "2026-12-10T15:45:34Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices"
+  },
   {
    "title": "US inflation held steady at 3.7% in November",
    "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
@@ -586,26 +606,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Washington the focus with Fed rate decision and shutdown threat",
-   "link": "https://www.ft.com/content/4e5fc38c-96dd-4c73-8b49-ce37cb3632ae?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-06T18:15:09Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US government shutdown threat, Nobel Prizes awarded, GDP updates"
-  },
-  {
-   "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-   "link": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-06T14:00:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates."
   }
  ]
 }
