@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-10T18:55:52Z",
- "checked_at": "2026-12-10T18:55:52Z",
+ "updated_at": "2026-12-10T20:33:53Z",
+ "checked_at": "2026-12-10T20:33:53Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T19:21:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
+  },
+  {
+   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+   "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-10T19:03:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion"
+  },
   {
    "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
    "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
@@ -586,26 +606,6 @@
     "USD"
    ],
    "summary": "Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week"
-  },
-  {
-   "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-   "link": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-   "source": "The Guardian",
-   "published": "2026-12-07T05:00:16Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Temporary recruitment fell at steepest rate in over a year last month, alongside a modest drop in permanent hiring Britain’s largest employers are warning of a slowdown in the jobs market amid growing concerns over…"
-  },
-  {
-   "title": "How much will food contribute to higher inflation in 2027?",
-   "link": "https://www.ft.com/content/4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b",
-   "source": "Financial Times",
-   "published": "2026-12-07T04:30:04Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Energy prices and weather dynamics are set to push agricultural prices up, but fierce competition between retailers could mitigate the impact on UK consumers"
   }
  ]
 }
