@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-11T09:00:02Z",
- "checked_at": "2026-12-11T09:00:02Z",
+ "updated_at": "2026-12-11T10:46:49Z",
+ "checked_at": "2026-12-11T10:46:49Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-11T09:32:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall…"
+  },
   {
    "title": "UK economy stalls in October but overall growth robust",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
@@ -596,16 +606,6 @@
     "AUD"
    ],
    "summary": "The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February."
-  },
-  {
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "source": "CNBC",
-   "published": "2026-12-07T20:42:19Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
   }
  ]
 }
