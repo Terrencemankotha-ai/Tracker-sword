@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-11T17:43:58Z",
- "checked_at": "2026-12-11T17:43:58Z",
+ "updated_at": "2026-12-11T19:27:02Z",
+ "checked_at": "2026-12-11T19:27:02Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+   "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-11T18:01:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects."
+  },
+  {
+   "title": "Lonesome dove",
+   "link": "https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3",
+   "source": "Financial Times",
+   "published": "2026-12-11T17:42:43Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Fed’s tightening decision and hawkish language set the tone for next week’s roster of central bank meetings"
+  },
   {
    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
@@ -567,6 +587,17 @@
    "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
   },
   {
+   "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-08T15:45:53Z",
+   "codes": [
+    "USD",
+    "GBP"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the…"
+  },
+  {
    "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
    "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -575,36 +606,6 @@
     "USD"
    ],
    "summary": "Should the S&P 500 only manage to hold its roughly 5% yearly gain, it would be a disappointment, one strategist said."
-  },
-  {
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "source": "CNBC",
-   "published": "2026-12-08T12:35:41Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy."
-  },
-  {
-   "title": "Pay growth supports Bank of Japan’s quarterly tightening schedule",
-   "link": "https://www.ft.com/content/909a9889-d61d-4c30-9fb2-4166d5eea83a",
-   "source": "Financial Times",
-   "published": "2026-12-08T10:19:21Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Real wage growth has been positive every month of this year"
-  },
-  {
-   "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "source": "CNBC",
-   "published": "2026-12-08T10:00:01Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
   }
  ]
 }
