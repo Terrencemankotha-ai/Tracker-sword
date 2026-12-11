@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-11T12:31:20Z",
- "checked_at": "2026-12-11T12:31:20Z",
+ "updated_at": "2026-12-11T14:24:50Z",
+ "checked_at": "2026-12-11T14:24:50Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
+   "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-11T12:52:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill."
+  },
   {
    "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
    "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
@@ -596,16 +606,6 @@
     "GBP"
    ],
    "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the…"
-  },
-  {
-   "title": "Korean won strengthens against dollar, yen on rising chip exports",
-   "link": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
-   "source": "Nikkei Asia",
-   "published": "2026-12-08T06:39:28Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
