@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-11T06:43:16Z",
- "checked_at": "2026-12-11T06:43:16Z",
+ "updated_at": "2026-12-11T09:00:02Z",
+ "checked_at": "2026-12-11T09:00:02Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK economy stalls in October but overall growth robust",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-11T08:12:50Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
+  },
+  {
+   "title": "UK economy stalled in October as consumers faced higher energy costs",
+   "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+   "source": "The Guardian",
+   "published": "2026-12-11T07:01:21Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from…"
+  },
   {
    "title": "UK GDP report to show if economy kept growing in October – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
@@ -586,26 +606,6 @@
     "USD"
    ],
    "summary": "Raising rates might be the easiest decision the Fed will have to make for a while."
-  },
-  {
-   "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
-   "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-07T16:20:11Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments."
-  },
-  {
-   "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-   "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-07T15:51:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley."
   }
  ]
 }
