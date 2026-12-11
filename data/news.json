@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-11T14:24:50Z",
- "checked_at": "2026-12-11T14:24:50Z",
+ "updated_at": "2026-12-11T17:43:58Z",
+ "checked_at": "2026-12-11T17:43:58Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "source": "CNBC",
+   "published": "2026-12-11T16:23:44Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
+  },
   {
    "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
    "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
@@ -595,17 +605,6 @@
     "USD"
    ],
    "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
-  },
-  {
-   "title": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-08T09:44:38Z",
-   "codes": [
-    "USD",
-    "GBP"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the…"
   }
  ]
 }
