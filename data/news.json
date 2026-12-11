@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-10T21:57:01Z",
- "checked_at": "2026-12-10T21:57:01Z",
+ "updated_at": "2026-12-11T02:54:38Z",
+ "checked_at": "2026-12-11T02:54:38Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
+   "link": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
+   "source": "Nikkei Asia",
+   "published": "2026-12-11T02:54:38Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Japan food price hikes move forward ahead of consumption tax cut",
+   "link": "https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut",
+   "source": "Nikkei Asia",
+   "published": "2026-12-11T02:54:38Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
    "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
@@ -586,26 +606,6 @@
     "USD"
    ],
    "summary": "Calls for faster tightening are unlikely to manifest this month"
-  },
-  {
-   "title": "UK housing market ‘subdued’ despite first monthly rise since June – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-07T07:37:56Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news, as Lloyds reports a small rise in UK house prices last month House prices in the capital are more than 5% below their record high, Lloyds reports. It says…"
-  },
-  {
-   "title": "FirstFT: Israel’s Eisenkot says he can form government",
-   "link": "https://www.ft.com/content/b7001b43-398b-4bd7-adae-32b99d210fec?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-07T05:34:29Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Also in today’s newsletter: Fed rate rises expected and the cost of money"
   }
  ]
 }
