@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-11T02:54:38Z",
- "checked_at": "2026-12-11T02:54:38Z",
+ "updated_at": "2026-12-11T06:43:16Z",
+ "checked_at": "2026-12-11T06:43:16Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK GDP report to show if economy kept growing in October – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-11T06:37:13Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news Good morning, and welcome to our rolling coverage of business, the financial markets and the world economy. The UK economy has been surprisingly resilient…"
+  },
+  {
+   "title": "UK close to finalising plans to increase tariffs on Chinese EVs",
+   "link": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-11T05:00:30Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Move would almost certainly lead to customers paying more for Chinese cars"
+  },
   {
    "title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
    "link": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
@@ -586,26 +606,6 @@
     "USD"
    ],
    "summary": "Financial conditions have already tightened ahead of the Federal Reserve’s next interest-rate decision, according to Morgan Stanley."
-  },
-  {
-   "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-   "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-07T12:31:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Plus, what Wednesday’s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX’s suddenly shelved M&A talks."
-  },
-  {
-   "title": "MPR Preview: Federal Reserve to raise rates to 4.0-4.25 per cent in December",
-   "link": "https://www.ft.com/content/97c756fa-d784-460c-beeb-e67b5efb431b",
-   "source": "Financial Times",
-   "published": "2026-12-07T11:30:04Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Calls for faster tightening are unlikely to manifest this month"
   }
  ]
 }
