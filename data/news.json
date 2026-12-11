@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-11T10:46:49Z",
- "checked_at": "2026-12-11T10:46:49Z",
+ "updated_at": "2026-12-11T12:31:20Z",
+ "checked_at": "2026-12-11T12:31:20Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-11T11:24:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018."
+  },
   {
    "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
    "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
@@ -596,16 +606,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Breaking: RBA board leaves cash rate on hold in unanimous decision",
-   "link": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
-   "source": "ABC News (AU)",
-   "published": "2026-12-08T03:36:14Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The RBA has held interest rates steady as expected at 4.85 per cent, bringing reprieve from further mortgage pain to Australian households. The central bank board next meets in February."
   }
  ]
 }
