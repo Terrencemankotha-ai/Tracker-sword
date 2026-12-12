@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-11T22:13:12Z",
- "checked_at": "2026-12-11T22:13:12Z",
+ "updated_at": "2026-12-12T16:40:17Z",
+ "checked_at": "2026-12-12T16:40:17Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
+   "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
+   "source": "The Guardian",
+   "published": "2026-12-12T16:00:38Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every…"
+  },
   {
    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
    "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
@@ -595,16 +605,6 @@
     "AUD"
    ],
    "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
-  },
-  {
-   "title": "Peterson: Why this could be the last boring Fed meeting",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-   "source": "CNBC",
-   "published": "2026-12-08T16:05:05Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance."
   }
  ]
 }
