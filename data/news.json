@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-12T16:40:17Z",
- "checked_at": "2026-12-12T16:40:17Z",
+ "updated_at": "2026-12-12T19:23:44Z",
+ "checked_at": "2026-12-12T19:23:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "source": "CNBC",
+   "published": "2026-12-12T18:00:01Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve."
+  },
   {
    "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
    "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
@@ -595,16 +605,6 @@
     "USD"
    ],
    "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not…"
-  },
-  {
-   "title": "Borrowers pay an extra $68m a day after year of rate hikes",
-   "link": "https://www.abc.net.au/news/2026-12-09/rate-rises-cost-68m-a-day/107476382",
-   "source": "ABC News (AU)",
-   "published": "2026-12-08T18:00:00Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Australian mortgage holders are paying a staggering $68 million a day in interest charges because of this year's five rate hikes, new research reveals."
   }
  ]
 }
