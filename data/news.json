@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-13T14:00:59Z",
- "checked_at": "2026-12-13T14:00:59Z",
+ "updated_at": "2026-12-13T15:12:16Z",
+ "checked_at": "2026-12-13T15:12:16Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Bank of England expected to raise interest rates for second month in row",
+   "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+   "source": "The Guardian",
+   "published": "2026-12-13T15:00:07Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for…"
+  },
   {
    "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
    "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
@@ -596,16 +606,6 @@
     "USD"
    ],
    "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House"
-  },
-  {
-   "title": "Surging dollar hits lucrative carry trades",
-   "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-09T04:00:02Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies"
   }
  ]
 }
