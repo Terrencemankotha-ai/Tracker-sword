@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-13T07:08:24Z",
- "checked_at": "2026-12-13T07:08:24Z",
+ "updated_at": "2026-12-13T12:09:20Z",
+ "checked_at": "2026-12-13T12:09:20Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Can we afford to stop growing?",
+   "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
+   "source": "The Guardian",
+   "published": "2026-12-13T12:00:03Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harder This winter, 80% of English house­holds will get £100…"
+  },
   {
    "title": "AI boom drives record rise in computer prices",
    "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
@@ -596,16 +606,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "source": "CNBC",
-   "published": "2026-12-09T01:48:55Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation."
   }
  ]
 }
