@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-13T15:12:16Z",
- "checked_at": "2026-12-13T15:12:16Z",
+ "updated_at": "2026-12-13T23:32:20Z",
+ "checked_at": "2026-12-13T23:32:20Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "source": "CNBC",
+   "published": "2026-12-13T22:47:31Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
+  },
   {
    "title": "Bank of England expected to raise interest rates for second month in row",
    "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
@@ -596,16 +606,6 @@
     "USD"
    ],
    "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
-  },
-  {
-   "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
-   "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-09T04:51:58Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House"
   }
  ]
 }
