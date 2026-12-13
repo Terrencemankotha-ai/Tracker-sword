@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-13T12:09:20Z",
- "checked_at": "2026-12-13T12:09:20Z",
+ "updated_at": "2026-12-13T14:00:59Z",
+ "checked_at": "2026-12-13T14:00:59Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-13T14:00:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience."
+  },
   {
    "title": "Can we afford to stop growing?",
    "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
@@ -596,16 +606,6 @@
     "USD"
    ],
    "summary": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies"
-  },
-  {
-   "title": "Japan IPO market slumps as 70% of listings trade below offer prices",
-   "link": "https://asia.nikkei.com/business/markets/japan-ipo-market-slumps-as-70-of-listings-trade-below-offer-prices",
-   "source": "Nikkei Asia",
-   "published": "2026-12-09T02:23:47Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
