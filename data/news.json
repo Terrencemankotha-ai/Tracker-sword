@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-12T19:23:44Z",
- "checked_at": "2026-12-12T19:23:44Z",
+ "updated_at": "2026-12-13T02:53:12Z",
+ "checked_at": "2026-12-13T02:53:12Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "BOJ and Japan banks race to catch up on tokenized deposits",
+   "link": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+   "source": "Nikkei Asia",
+   "published": "2026-12-13T02:53:12Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
    "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
@@ -595,16 +605,6 @@
     "USD"
    ],
    "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative."
-  },
-  {
-   "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-   "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-08T19:43:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "President Trump jacked up tariffs to historic levels last year because he detests high trade deficits and views them as terrible for the economy. Yet the trade deficit remains as high as ever — and that’s not…"
   }
  ]
 }
