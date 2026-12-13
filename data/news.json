@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-13T02:53:12Z",
- "checked_at": "2026-12-13T02:53:12Z",
+ "updated_at": "2026-12-13T07:08:24Z",
+ "checked_at": "2026-12-13T07:08:24Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "AI boom drives record rise in computer prices",
+   "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-13T05:00:09Z",
+   "codes": [
+    "EUR",
+    "GBP"
+   ],
+   "summary": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK"
+  },
   {
    "title": "BOJ and Japan banks race to catch up on tokenized deposits",
    "link": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
@@ -595,16 +606,6 @@
     "USD"
    ],
    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation."
-  },
-  {
-   "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-   "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-08T22:06:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative."
   }
  ]
 }
