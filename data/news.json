@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-14T17:43:23Z",
- "checked_at": "2026-12-14T17:43:23Z",
+ "updated_at": "2026-12-14T19:29:49Z",
+ "checked_at": "2026-12-14T19:29:49Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
+   "link": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
+   "source": "Nikkei Asia",
+   "published": "2026-12-14T19:29:49Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Storks and kingfishers to feature on redesigned euro banknotes",
+   "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+   "source": "The Guardian",
+   "published": "2026-12-14T18:13:02Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to…"
+  },
   {
    "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
    "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
@@ -588,26 +608,6 @@
     "USD"
    ],
    "summary": "Further tightening ahead as Fed releases hawkish projections for next year"
-  },
-  {
-   "title": "Here is what changed in the new Fed statement",
-   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
-   "source": "CNBC",
-   "published": "2026-12-09T19:17:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October."
-  },
-  {
-   "title": "US Federal Reserve raises rates by a quarter of a percentage point",
-   "link": "https://www.abc.net.au/news/2026-12-10/federal-reserve-raises-us-interest-rates/107482066",
-   "source": "ABC News (AU)",
-   "published": "2026-12-09T19:16:10Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation."
   }
  ]
 }
