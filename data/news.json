@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-14T15:58:10Z",
- "checked_at": "2026-12-14T15:58:10Z",
+ "updated_at": "2026-12-14T17:43:23Z",
+ "checked_at": "2026-12-14T17:43:23Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
+   "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
+   "source": "The Guardian",
+   "published": "2026-12-14T17:21:14Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday,…"
+  },
   {
    "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
    "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
@@ -598,16 +608,6 @@
     "USD"
    ],
    "summary": "An interest rate rise by the US central bank had been widely anticipated amid stubbornly high inflation."
-  },
-  {
-   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T19:12:42Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
   }
  ]
 }
