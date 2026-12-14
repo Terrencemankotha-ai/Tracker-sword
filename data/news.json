@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-13T23:32:20Z",
- "checked_at": "2026-12-13T23:32:20Z",
+ "updated_at": "2026-12-14T07:08:27Z",
+ "checked_at": "2026-12-14T07:08:27Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
+   "link": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
+   "source": "Nikkei Asia",
+   "published": "2026-12-14T07:08:27Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Weaker oil prices and pay outlook reduce prospect of BoE rate rise",
+   "link": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-14T05:00:19Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Easing inflationary pressures leave policymakers divided over need for further tightening"
+  },
   {
    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
    "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
@@ -586,26 +606,6 @@
     "USD"
    ],
    "summary": "Plus, why Michael Burry is betting against two cybersecurity winners and what it could cost to pay off a $300,000 mortgage with an inherited IRA."
-  },
-  {
-   "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
-   "link": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
-   "source": "The Guardian",
-   "published": "2026-12-09T09:38:34Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Reports say Natalie Harp contacted members of central bank’s board days before vote when rise is expected An aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rates days before the…"
-  },
-  {
-   "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
-   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T09:19:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views."
   }
  ]
 }
