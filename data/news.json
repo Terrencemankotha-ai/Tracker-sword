@@ -1,10 +1,32 @@
 {
- "updated_at": "2026-12-14T07:08:27Z",
- "checked_at": "2026-12-14T07:08:27Z",
+ "updated_at": "2026-12-14T10:02:04Z",
+ "checked_at": "2026-12-14T10:02:04Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+   "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-14T09:49:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group."
+  },
+  {
+   "title": "Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-14T09:10:04Z",
+   "codes": [
+    "USD",
+    "GBP",
+    "AUD"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia The pound has dropped to its lowest level against the US dollar…"
+  },
   {
    "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
    "link": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
@@ -14,6 +36,16 @@
     "JPY"
    ],
    "summary": ""
+  },
+  {
+   "title": "MPR preview: Bank of England’s December meeting",
+   "link": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
+   "source": "Financial Times",
+   "published": "2026-12-14T05:30:08Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The FT’s guide on what to look out for on December 17"
   },
   {
    "title": "Weaker oil prices and pay outlook reduce prospect of BoE rate rise",
@@ -576,36 +608,6 @@
     "USD"
    ],
    "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that."
-  },
-  {
-   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T15:05:02Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans"
-  },
-  {
-   "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "source": "CNBC",
-   "published": "2026-12-09T13:05:01Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence."
-  },
-  {
-   "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
-   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T12:27:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Plus, why Michael Burry is betting against two cybersecurity winners and what it could cost to pay off a $300,000 mortgage with an inherited IRA."
   }
  ]
 }
