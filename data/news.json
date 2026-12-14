@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-14T11:59:02Z",
- "checked_at": "2026-12-14T11:59:02Z",
+ "updated_at": "2026-12-14T15:58:10Z",
+ "checked_at": "2026-12-14T15:58:10Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+   "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-14T15:46:07Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises"
+  },
+  {
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+   "source": "CNBC",
+   "published": "2026-12-14T14:31:33Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation."
+  },
   {
    "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
@@ -588,26 +608,6 @@
     "USD"
    ],
    "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\"."
-  },
-  {
-   "title": "Fed expected to raise interest rates",
-   "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-09T17:59:42Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs"
-  },
-  {
-   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-   "source": "CNBC",
-   "published": "2026-12-09T17:41:15Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence."
   }
  ]
 }
