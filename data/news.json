@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-14T10:02:04Z",
- "checked_at": "2026-12-14T10:02:04Z",
+ "updated_at": "2026-12-14T11:59:02Z",
+ "checked_at": "2026-12-14T11:59:02Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+   "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-14T11:04:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations."
+  },
   {
    "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
    "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
@@ -590,24 +600,14 @@
    "summary": "Latest deliberations on monetary policy take place as Donald Trump doubles down on demands for lower borrowing costs"
   },
   {
-   "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
-   "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T17:24:00Z",
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "source": "CNBC",
+   "published": "2026-12-09T17:41:15Z",
    "codes": [
     "USD"
    ],
-   "summary": "The Fed is expected to hike its benchmark interest rate for the second time in 2026, and experts think more hikes could follow next year."
-  },
-  {
-   "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-   "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T16:58:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that."
+   "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence."
   }
  ]
 }
