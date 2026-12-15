@@ -1,10 +1,130 @@
 {
- "updated_at": "2026-12-14T19:29:49Z",
- "checked_at": "2026-12-14T19:29:49Z",
+ "updated_at": "2026-12-15T14:48:24Z",
+ "checked_at": "2026-12-15T14:48:24Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Why higher rates are not luring Japanese money home",
+   "link": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
+   "source": "Nikkei Asia",
+   "published": "2026-12-15T14:48:24Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
+   "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-15T13:35:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence"
+  },
+  {
+   "title": "UK electric vehicle sales target to be cut by government",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T13:31:51Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+  },
+  {
+   "title": "Australia's housing market takes $500 billion hit as prices tumble",
+   "link": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
+   "source": "ABC News (AU)",
+   "published": "2026-12-15T13:00:41Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data."
+  },
+  {
+   "title": "Stocks are in correction. A recession signal is close.",
+   "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-15T12:31:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more."
+  },
+  {
+   "title": "Fed independence triumphs over Trump",
+   "link": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-15T12:30:08Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "US president’s aggressive moves amounted to nothing and he is out of ammunition"
+  },
+  {
+   "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+   "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-15T12:30:00Z",
+   "codes": [
+    "XAU"
+   ],
+   "summary": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026."
+  },
+  {
+   "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
+   "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-15T10:10:46Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Labour market snapshot comes ahead of Bank of England interest rate decision this week"
+  },
+  {
+   "title": "European Central Bank’s last rate rise under Lagarde",
+   "link": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
+   "source": "Financial Times",
+   "published": "2026-12-15T09:46:50Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "The FT’s guide on what to look out for on December 17"
+  },
+  {
+   "title": "UK wage growth grinds to halt and unemployment rises",
+   "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+   "source": "The Guardian",
+   "published": "2026-12-15T08:24:26Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen,…"
+  },
+  {
+   "title": "Burnham plans to embed AI across UK public services and economy",
+   "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+   "source": "The Guardian",
+   "published": "2026-12-15T07:33:37Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’…"
+  },
+  {
+   "title": "First major redesign of euro banknotes revealed",
+   "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-15T02:21:05Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s."
+  },
   {
    "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
    "link": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
@@ -487,127 +607,6 @@
     "USD"
    ],
    "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate…"
-  },
-  {
-   "title": "BOJ to raise policy rate to 1.5%, poised to continue hikes in 2027",
-   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027",
-   "source": "Nikkei Asia",
-   "published": "2026-12-10T09:17:04Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "BOJ to raise its policy rate to 1.5% next week",
-   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week",
-   "source": "Nikkei Asia",
-   "published": "2026-12-10T06:53:14Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "source": "CNBC",
-   "published": "2026-12-09T22:59:12Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
-  },
-  {
-   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-   "source": "CNBC",
-   "published": "2026-12-09T22:10:57Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase"
-  },
-  {
-   "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
-   "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T22:10:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The S&P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months."
-  },
-  {
-   "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
-   "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-09T21:48:49Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
-  },
-  {
-   "title": "Yen hits 4-month low against dollar after Fed rate hike",
-   "link": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
-   "source": "Nikkei Asia",
-   "published": "2026-12-09T21:44:51Z",
-   "codes": [
-    "USD",
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
-   "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-09T21:33:55Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Also in today’s newsletter: Hong Kong passes ‘game-changing’ tax cuts and Trump media group’s $2.5bn bitcoin bet unravels"
-  },
-  {
-   "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-09T21:23:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Federal Reserve sent a clear message to Wall Street and Main Street alike: It’s going to jack up interest rates as much as needed to bring stubborn U.S. inflation under control."
-  },
-  {
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-09T21:02:37Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
-  },
-  {
-   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-   "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-   "source": "CNBC",
-   "published": "2026-12-09T20:57:44Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path."
-  },
-  {
-   "title": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
-   "link": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
-   "source": "Financial Times",
-   "published": "2026-12-09T19:22:39Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Further tightening ahead as Fed releases hawkish projections for next year"
   }
  ]
 }
