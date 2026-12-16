@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T14:48:22Z",
- "checked_at": "2026-12-15T14:48:22Z",
+ "updated_at": "2026-12-16T07:22:24Z",
+ "checked_at": "2026-12-16T07:22:24Z",
  "latest": [
   {
    "code": "USD",
@@ -72,17 +72,17 @@
    "code": "GBP",
    "economy": "United Kingdom",
    "measure": "CPI, all items",
-   "period": "2026-10",
+   "period": "2026-11",
    "headline": 3.6,
-   "previous": 3.5,
+   "previous": 3.6,
    "core": 2.8,
    "core_label": "Core CPI (ex energy, food, alcohol & tobacco)",
    "target_low": 2.0,
    "target_high": 2.0,
    "target_note": "BoE 2%",
-   "released": "2026-11-18",
-   "next_release": "2026-12-16",
-   "next_period": "2026-11",
+   "released": "2026-12-16",
+   "next_release": "2027-01-20",
+   "next_period": "2026-12",
    "agency": "Office for National Statistics",
    "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices",
    "status": "Final",
@@ -169,8 +169,8 @@
    "2026-07": 2.9,
    "2026-08": 3.1,
    "2026-09": 3.5,
-   "2025-10": 3.6,
-   "2026-10": 3.6
+   "2026-10": 3.6,
+   "2026-11": 3.6
   },
   "AUD": {
    "2025-11": 3.4,
@@ -216,6 +216,13 @@
    "period": "2026-11",
    "headline": 3.7,
    "msg": "USD 2026-11: 3.7%"
+  },
+  {
+   "at": "2026-12-16T07:22:22Z",
+   "code": "GBP",
+   "period": "2026-11",
+   "headline": 3.6,
+   "msg": "GBP 2026-11: 3.6%"
   }
  ],
  "problems": [

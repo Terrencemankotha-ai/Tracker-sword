@@ -1,10 +1,111 @@
 {
- "updated_at": "2026-12-15T14:48:24Z",
- "checked_at": "2026-12-15T14:48:24Z",
+ "updated_at": "2026-12-16T07:22:28Z",
+ "checked_at": "2026-12-16T07:22:28Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan regional banks' bond issuance soars sevenfold in funding race",
+   "link": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race",
+   "source": "Nikkei Asia",
+   "published": "2026-12-16T07:22:28Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Fed tightening dims outlook for another US-Japan yen intervention",
+   "link": "https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention",
+   "source": "Nikkei Asia",
+   "published": "2026-12-16T07:22:28Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Japan bond yields fall as foreign investors reassess fiscal risks",
+   "link": "https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks",
+   "source": "Nikkei Asia",
+   "published": "2026-12-16T07:22:28Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "UK inflation rate remains at 3.6%",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T07:11:53Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices."
+  },
+  {
+   "title": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
+   "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+   "source": "The Guardian",
+   "published": "2026-12-16T07:03:28Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last…"
+  },
+  {
+   "title": "Inflation unexpectedly held steady at 3.6% in November",
+   "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-16T07:01:13Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Figure comes ahead of Bank of England interest rate decision this week"
+  },
+  {
+   "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+   "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-16T05:00:15Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’"
+  },
+  {
+   "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+   "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-16T05:00:14Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs"
+  },
+  {
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+   "source": "CNBC",
+   "published": "2026-12-15T20:34:26Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
+  },
+  {
+   "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/15/the-guardian-view-on-andy-burnhams-10-year-plan-taking-back-control-of-the-cost-of-living",
+   "source": "The Guardian",
+   "published": "2026-12-15T18:30:09Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn’t be powerless Ahead of this week’s publication of Andy Burnham’s 10-year plan, the…"
+  },
   {
    "title": "Why higher rates are not luring Japanese money home",
    "link": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
@@ -507,106 +608,6 @@
     "USD"
    ],
    "summary": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices"
-  },
-  {
-   "title": "US inflation held steady at 3.7% in November",
-   "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-10T14:59:29Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Persistent price pressures bolster bets on further interest rate increases by Federal Reserve"
-  },
-  {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "source": "CNBC",
-   "published": "2026-12-10T14:38:40Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast."
-  },
-  {
-   "title": "US inflation steady at 3.7% - here's what is happening with prices",
-   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-10T14:37:50Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US inflation eased slightly in November due to lower petrol prices."
-  },
-  {
-   "title": "Fed ignores Trump’s demands for deep rate cuts",
-   "link": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-10T14:00:09Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Also in today’s newsletter, US budget watchdog chief warns of reckoning over ballooning debt"
-  },
-  {
-   "title": "US inflation remains stubbornly high as consumer prices rise",
-   "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
-   "source": "The Guardian",
-   "published": "2026-12-10T13:47:09Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Economy saw annual inflation increase to 3.7% as war on Iran has caused energy prices to spike Inflation in the US remained stubbornly elevated in November, increasing to an annual rate of 3.7% as energy prices…"
-  },
-  {
-   "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-   "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T12:27:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The CPI report is in focus. Plus, Jensen Huang’s new $1 salary at Nvidia, Broadcom’s AI chip-sales boom and a “mega backdoor” Roth strategy for high earners."
-  },
-  {
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-   "source": "CNBC",
-   "published": "2026-12-10T12:00:01Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year."
-  },
-  {
-   "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-   "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T10:42:00Z",
-   "codes": [
-    "XAU"
-   ],
-   "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists."
-  },
-  {
-   "title": "Modest recovery in UK housing market expected in 2027",
-   "link": "https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide",
-   "source": "The Guardian",
-   "published": "2026-12-10T10:34:45Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Nationwide predicts average house prices will rise by 1%, as higher energy and mortgage costs dampen demand The UK housing market will stage only a modest recovery in 2027, with average prices rising by 1%, as higher…"
-  },
-  {
-   "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-   "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T10:09:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate…"
   }
  ]
 }
