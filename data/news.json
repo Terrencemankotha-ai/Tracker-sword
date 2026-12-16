@@ -1,10 +1,60 @@
 {
- "updated_at": "2026-12-16T07:22:28Z",
- "checked_at": "2026-12-16T07:22:28Z",
+ "updated_at": "2026-12-16T18:21:37Z",
+ "checked_at": "2026-12-16T18:21:37Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "source": "CNBC",
+   "published": "2026-12-16T18:09:56Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks."
+  },
+  {
+   "title": "Corporate America to boost prices sharply again in 2027",
+   "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-16T12:30:09Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "US finance chiefs expect strong inflation pressures to persist despite Federal Reserve rate rises"
+  },
+  {
+   "title": "What is happening to UK prices?",
+   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T12:28:25Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
+  },
+  {
+   "title": "Is Christmas more expensive this year?",
+   "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-16T11:50:47Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for…"
+  },
+  {
+   "title": "November inflation data adds to case for a BoE December hold",
+   "link": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+   "source": "Financial Times",
+   "published": "2026-12-16T07:59:50Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation"
+  },
   {
    "title": "Japan regional banks' bond issuance soars sevenfold in funding race",
    "link": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race",
@@ -95,6 +145,16 @@
     "USD"
    ],
    "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
+  },
+  {
+   "title": "Woolworths offline until at least 2027, AMP forecasts 'mild recession' and four rate cuts — as it happened",
+   "link": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
+   "source": "ABC News (AU)",
+   "published": "2026-12-15T20:19:46Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Woolworths says it will be offline until 2027 at the earliest, the ASX has fallen sharply as investors flee banks and AMP is forecasting a recession and four RBA rate cuts."
   },
   {
    "title": "The Guardian view on Andy Burnham’s 10-year plan: taking back control of the cost of living | Editorial",
@@ -548,66 +608,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T21:39:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline."
-  },
-  {
-   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T19:21:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began."
-  },
-  {
-   "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-   "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T19:03:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion"
-  },
-  {
-   "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
-   "link": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-10T17:46:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "You may be surprised by the stock market’s average return in the wake of past rate hikes"
-  },
-  {
-   "title": "Stocks slide and dollar surges after Fed signals further rate rises",
-   "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-10T16:30:11Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Wall Street indices fall after central bank lifts borrowing costs and data confirms stubbornly high US inflation"
-  },
-  {
-   "title": "November inflation data underpins Fed’s hawkish shift",
-   "link": "https://www.ft.com/content/98e48b88-f19d-4340-9f0c-9a116022fc14",
-   "source": "Financial Times",
-   "published": "2026-12-10T15:45:34Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US central bank will remain alert amid some signs of broadening price pressures offsetting lower energy prices"
   }
  ]
 }
