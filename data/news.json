@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-17T14:16:47Z",
- "checked_at": "2026-12-17T14:16:47Z",
+ "updated_at": "2026-12-17T19:18:51Z",
+ "checked_at": "2026-12-17T19:18:51Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "source": "CNBC",
+   "published": "2026-12-17T16:27:31Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane."
+  },
   {
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -601,16 +611,6 @@
     "GBP"
    ],
    "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for…"
-  },
-  {
-   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-13T14:00:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience."
   }
  ]
 }
