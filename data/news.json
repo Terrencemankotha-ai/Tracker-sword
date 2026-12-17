@@ -1,10 +1,112 @@
 {
- "updated_at": "2026-12-17T06:38:41Z",
- "checked_at": "2026-12-17T06:38:41Z",
+ "updated_at": "2026-12-17T14:16:47Z",
+ "checked_at": "2026-12-17T14:16:47Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "source": "CNBC",
+   "published": "2026-12-17T14:09:02Z",
+   "codes": [
+    "USD",
+    "EUR",
+    "GBP"
+   ],
+   "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029."
+  },
+  {
+   "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+   "link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-17T14:09:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billion a year."
+  },
+  {
+   "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-17T14:08:54Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decision Bank of England leaves interest rates on hold at 4% Andy Burnham’s pledge to cap train ticket prices has hit the share price…"
+  },
+  {
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T14:04:59Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland."
+  },
+  {
+   "title": "ECB raises interest rates a quarter point to 2.75%",
+   "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-17T13:49:57Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices"
+  },
+  {
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-17T13:43:08Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions."
+  },
+  {
+   "title": "The ECB raises rates again and forecasts higher inflation next year",
+   "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
+   "source": "Financial Times",
+   "published": "2026-12-17T13:32:30Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "The expected move puts the central bank into slightly restrictive territory"
+  },
+  {
+   "title": "Bank of England leaves interest rates on hold at 4%",
+   "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+   "source": "The Guardian",
+   "published": "2026-12-17T13:03:21Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy Business live – latest updates The Bank of England has kept interest rates on hold at 4%, underscoring concerns over the…"
+  },
+  {
+   "title": "Bank of England holds rates steady at 4%",
+   "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-17T13:01:48Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices"
+  },
+  {
+   "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
+   "link": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+   "source": "The Guardian",
+   "published": "2026-12-17T06:42:20Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "In today’s newsletter: Long-term plans have often been derided as political vanity projects, but with public services under pressure and voters weary of short-termism, Burnham hopes to prove his blueprint is…"
+  },
   {
    "title": "The ghosts of corrections past",
    "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
@@ -509,107 +611,6 @@
     "USD"
    ],
    "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience."
-  },
-  {
-   "title": "Can we afford to stop growing?",
-   "link": "https://www.theguardian.com/books/2026/dec/13/can-we-afford-to-stop-growing",
-   "source": "The Guardian",
-   "published": "2026-12-13T12:00:03Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Whether to embrace economic growth is a question that’s divided the left since the industrial revolution. But without it progressive politics becomes much harder This winter, 80% of English house­holds will get £100…"
-  },
-  {
-   "title": "AI boom drives record rise in computer prices",
-   "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-13T05:00:09Z",
-   "codes": [
-    "EUR",
-    "GBP"
-   ],
-   "summary": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK"
-  },
-  {
-   "title": "BOJ and Japan banks race to catch up on tokenized deposits",
-   "link": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
-   "source": "Nikkei Asia",
-   "published": "2026-12-13T02:53:12Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-   "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-   "source": "CNBC",
-   "published": "2026-12-12T18:00:01Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve."
-  },
-  {
-   "title": "Britons keep gambling over their mortgages. They need help to get better odds | Phillip Inman",
-   "link": "https://www.theguardian.com/business/2026/dec/12/britons-mortgage-interest-rates-government-bank-of-england",
-   "source": "The Guardian",
-   "published": "2026-12-12T16:00:38Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Only joint action from the government and Bank of England can ease the squeeze of variable rate finance Britain has a gambling problem. And, as a nation of gamblers, we are running out of time and money with every…"
-  },
-  {
-   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-11T21:41:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The 10-year Treasury yield now sits below the September level when the Fed raised rates for the first time in three years — suggesting the rate peaked"
-  },
-  {
-   "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-   "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-11T18:01:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects."
-  },
-  {
-   "title": "Lonesome dove",
-   "link": "https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3",
-   "source": "Financial Times",
-   "published": "2026-12-11T17:42:43Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Fed’s tightening decision and hawkish language set the tone for next week’s roster of central bank meetings"
-  },
-  {
-   "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "source": "CNBC",
-   "published": "2026-12-11T16:23:44Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas."
-  },
-  {
-   "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
-   "link": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-11T12:52:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill."
   }
  ]
 }
