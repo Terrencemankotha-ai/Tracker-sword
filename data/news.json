@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-17T19:18:51Z",
- "checked_at": "2026-12-17T19:18:51Z",
+ "updated_at": "2026-12-17T23:03:06Z",
+ "checked_at": "2026-12-17T23:03:06Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The yuan is chasing borrowers; the yen kept its investors",
+   "link": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors",
+   "source": "Nikkei Asia",
+   "published": "2026-12-17T23:03:06Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "The 'demoralising' reality of Australia's competitive jobs market",
+   "link": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
+   "source": "ABC News (AU)",
+   "published": "2026-12-17T18:00:00Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "What is it like to be unemployed right now? More than 100 readers told us about the \"soul-sucking\" reality of searching for a job."
+  },
   {
    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
@@ -591,26 +611,6 @@
     "GBP"
    ],
    "summary": "Easing inflationary pressures leave policymakers divided over need for further tightening"
-  },
-  {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "source": "CNBC",
-   "published": "2026-12-13T22:47:31Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
-  },
-  {
-   "title": "Bank of England expected to raise interest rates for second month in row",
-   "link": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
-   "source": "The Guardian",
-   "published": "2026-12-13T15:00:07Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Decision amid concerns about entrenched inflation comes as households also face steep rise in energy bills The Bank of England is expected to raise interest rates for a second time in as many months on Thursday for…"
   }
  ]
 }
