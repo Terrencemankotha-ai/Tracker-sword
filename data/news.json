@@ -1,10 +1,60 @@
 {
- "updated_at": "2026-12-17T00:37:36Z",
- "checked_at": "2026-12-17T00:37:36Z",
+ "updated_at": "2026-12-17T06:38:41Z",
+ "checked_at": "2026-12-17T06:38:41Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The ghosts of corrections past",
+   "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-17T05:00:16Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "If things get worse for stocks, the Fed won’t be able to save us"
+  },
+  {
+   "title": "Hold the cola: How Aussie-made craft rum is coming for whisky's crown",
+   "link": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
+   "source": "ABC News (AU)",
+   "published": "2026-12-17T04:00:00Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share."
+  },
+  {
+   "title": "More bad news for retail workers with further David Jones stores to close",
+   "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
+   "source": "ABC News (AU)",
+   "published": "2026-12-17T03:52:52Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia. The workers' union believes this puts another 510 retail jobs on the…"
+  },
+  {
+   "title": "Japan interest rates could climb above 2% next year, economists say",
+   "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-17T03:51:22Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Expectations of an increase in borrowing costs on Friday turn attention to BoJ’s tightening pace in 2027"
+  },
+  {
+   "title": "Unemployment dips slightly to 4.8pc in November as part-time jobs increase",
+   "link": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+   "source": "ABC News (AU)",
+   "published": "2026-12-17T00:49:42Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms."
+  },
   {
    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
@@ -560,56 +610,6 @@
     "USD"
    ],
    "summary": "Plus, how Nvidia now plans to fight chip smuggling and when selling a losing stock can cut your tax bill."
-  },
-  {
-   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-11T11:24:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Fundstrat’s Tom Lee says investors are wary of buying stocks due to worries about AI financing, a hawkish Federal Reserve, cyberattacks and parallels with 2018."
-  },
-  {
-   "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-11T09:32:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Recession risks are still underpriced by the market — and a simple collection of nine stocks that has thrived as the broader stock market has tumbled since its October peak are ripe for faltering, said a team of Wall…"
-  },
-  {
-   "title": "UK economy stalls in October but overall growth robust",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-11T08:12:50Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "The economy failed to grow in October, which was weaker than analysts had expected."
-  },
-  {
-   "title": "UK economy stalled in October as consumers faced higher energy costs",
-   "link": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-   "source": "The Guardian",
-   "published": "2026-12-11T07:01:21Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Business live – latest updates Britain’s economy unexpectedly stalled in October as households come under mounting pressure from…"
-  },
-  {
-   "title": "UK GDP report to show if economy kept growing in October – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-11T06:37:13Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news Good morning, and welcome to our rolling coverage of business, the financial markets and the world economy. The UK economy has been surprisingly resilient…"
   }
  ]
 }
