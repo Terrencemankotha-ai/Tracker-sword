@@ -1,10 +1,42 @@
 {
- "updated_at": "2026-12-16T18:21:37Z",
- "checked_at": "2026-12-16T18:21:37Z",
+ "updated_at": "2026-12-17T00:37:36Z",
+ "checked_at": "2026-12-17T00:37:36Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+   "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+   "source": "The Guardian",
+   "published": "2026-12-17T00:36:27Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and…"
+  },
+  {
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "source": "CNBC",
+   "published": "2026-12-17T00:01:01Z",
+   "codes": [
+    "USD",
+    "EUR",
+    "GBP"
+   ],
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
+  },
+  {
+   "title": "MPR preview: Bank of Japan’s December meeting",
+   "link": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
+   "source": "Financial Times",
+   "published": "2026-12-16T18:10:07Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "The FT’s guide on what to look out for on December 18"
+  },
   {
    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
@@ -578,36 +610,6 @@
     "GBP"
    ],
    "summary": "Rolling coverage of the latest economic and financial news Good morning, and welcome to our rolling coverage of business, the financial markets and the world economy. The UK economy has been surprisingly resilient…"
-  },
-  {
-   "title": "UK close to finalising plans to increase tariffs on Chinese EVs",
-   "link": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-11T05:00:30Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Move would almost certainly lead to customers paying more for Chinese cars"
-  },
-  {
-   "title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
-   "link": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns",
-   "source": "Nikkei Asia",
-   "published": "2026-12-11T02:54:38Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Japan food price hikes move forward ahead of consumption tax cut",
-   "link": "https://asia.nikkei.com/business/food-beverage/japan-food-price-hikes-move-forward-ahead-of-consumption-tax-cut",
-   "source": "Nikkei Asia",
-   "published": "2026-12-11T02:54:38Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
