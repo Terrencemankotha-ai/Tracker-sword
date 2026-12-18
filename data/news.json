@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-18T15:43:33Z",
- "checked_at": "2026-12-18T15:43:33Z",
+ "updated_at": "2026-12-18T20:29:12Z",
+ "checked_at": "2026-12-18T20:29:12Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Santa pause",
+   "link": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
+   "source": "Financial Times",
+   "published": "2026-12-18T16:30:09Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers"
+  },
   {
    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
    "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
@@ -24,6 +34,16 @@
     "USD"
    ],
    "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
+  },
+  {
+   "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+   "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "source": "The Guardian",
+   "published": "2026-12-18T09:41:21Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI…"
   },
   {
    "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
@@ -590,26 +610,6 @@
     "EUR"
    ],
    "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s."
-  },
-  {
-   "title": "How Japan's Takaichi outmaneuvered opposition to win key tax cut",
-   "link": "https://asia.nikkei.com/politics/how-japan-s-takaichi-outmaneuvered-opposition-to-win-key-tax-cut",
-   "source": "Nikkei Asia",
-   "published": "2026-12-14T19:29:49Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Storks and kingfishers to feature on redesigned euro banknotes",
-   "link": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
-   "source": "The Guardian",
-   "published": "2026-12-14T18:13:02Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to…"
   }
  ]
 }
