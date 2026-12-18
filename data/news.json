@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-18T08:44:28Z",
- "checked_at": "2026-12-18T08:44:28Z",
+ "updated_at": "2026-12-18T15:43:33Z",
+ "checked_at": "2026-12-18T15:43:33Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "source": "CNBC",
+   "published": "2026-12-18T15:02:49Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
+  },
+  {
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "source": "CNBC",
+   "published": "2026-12-18T14:48:16Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
+  },
+  {
+   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+   "source": "Financial Times",
+   "published": "2026-12-18T09:38:35Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move"
+  },
   {
    "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
    "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
@@ -27,6 +57,16 @@
    "summary": "Rolling coverage of the latest economic and financial news Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free The Bank of Japan has joined the ranks of central banks raising…"
   },
   {
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T08:12:12Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+  },
+  {
    "title": "Bank of Japan raises rates to 31-year high",
    "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
    "source": "Financial Times",
@@ -35,6 +75,16 @@
     "JPY"
    ],
    "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year"
+  },
+  {
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "published": "2026-12-18T00:42:47Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
   },
   {
    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
@@ -560,56 +610,6 @@
     "EUR"
    ],
    "summary": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to…"
-  },
-  {
-   "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-   "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-   "source": "The Guardian",
-   "published": "2026-12-14T17:21:14Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday,…"
-  },
-  {
-   "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-   "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-14T15:46:07Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises"
-  },
-  {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "source": "CNBC",
-   "published": "2026-12-14T14:31:33Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation."
-  },
-  {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "source": "CNBC",
-   "published": "2026-12-14T13:08:20Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
-  },
-  {
-   "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
-   "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-14T11:04:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations."
   }
  ]
 }
