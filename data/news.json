@@ -1,10 +1,41 @@
 {
- "updated_at": "2026-12-18T02:12:53Z",
- "checked_at": "2026-12-18T02:12:53Z",
+ "updated_at": "2026-12-18T08:44:28Z",
+ "checked_at": "2026-12-18T08:44:28Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
+   "source": "Nikkei Asia",
+   "published": "2026-12-18T08:44:28Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-18T08:35:22Z",
+   "codes": [
+    "JPY",
+    "GBP"
+   ],
+   "summary": "Rolling coverage of the latest economic and financial news Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free The Bank of Japan has joined the ranks of central banks raising…"
+  },
+  {
+   "title": "Bank of Japan raises rates to 31-year high",
+   "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-18T04:19:52Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year"
+  },
   {
    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
    "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
@@ -579,38 +610,6 @@
     "USD"
    ],
    "summary": "Morgan Stanley’s Mike Wilson thinks he can already see signs, from falling 2-year yields to reserve banking operations, that suggest the top is in for hawkish Fed expectations."
-  },
-  {
-   "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-   "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-14T09:49:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group."
-  },
-  {
-   "title": "Meta resolving problems after Facebook, Instagram and WhatsApp outages reported – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-14T09:10:04Z",
-   "codes": [
-    "USD",
-    "GBP",
-    "AUD"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia The pound has dropped to its lowest level against the US dollar…"
-  },
-  {
-   "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
-   "link": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
-   "source": "Nikkei Asia",
-   "published": "2026-12-14T07:08:27Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
