@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-17T23:03:06Z",
- "checked_at": "2026-12-17T23:03:06Z",
+ "updated_at": "2026-12-18T02:12:53Z",
+ "checked_at": "2026-12-18T02:12:53Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "source": "CNBC",
+   "published": "2026-12-18T00:00:10Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
+  },
   {
    "title": "The yuan is chasing borrowers; the yen kept its investors",
    "link": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors",
@@ -551,6 +561,16 @@
    "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation."
   },
   {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "source": "CNBC",
+   "published": "2026-12-14T13:08:20Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn."
+  },
+  {
    "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
    "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -591,26 +611,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "MPR preview: Bank of England’s December meeting",
-   "link": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
-   "source": "Financial Times",
-   "published": "2026-12-14T05:30:08Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "The FT’s guide on what to look out for on December 17"
-  },
-  {
-   "title": "Weaker oil prices and pay outlook reduce prospect of BoE rate rise",
-   "link": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-14T05:00:19Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Easing inflationary pressures leave policymakers divided over need for further tightening"
   }
  ]
 }
