@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-18T20:29:12Z",
- "checked_at": "2026-12-18T20:29:12Z",
+ "updated_at": "2026-12-18T23:53:00Z",
+ "checked_at": "2026-12-18T23:53:00Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+   "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-18T20:44:52Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
+  },
   {
    "title": "Santa pause",
    "link": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
@@ -600,16 +610,6 @@
     "GBP"
    ],
    "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’…"
-  },
-  {
-   "title": "First major redesign of euro banknotes revealed",
-   "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-15T02:21:05Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s."
   }
  ]
 }
