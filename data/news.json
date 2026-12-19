@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-18T23:53:00Z",
- "checked_at": "2026-12-18T23:53:00Z",
+ "updated_at": "2026-12-19T15:51:43Z",
+ "checked_at": "2026-12-19T15:51:43Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japanese companies issue record $160bn in foreign-currency bonds",
+   "link": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
+   "source": "Nikkei Asia",
+   "published": "2026-12-19T15:51:42Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
    "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
@@ -600,16 +610,6 @@
     "GBP"
    ],
    "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen,…"
-  },
-  {
-   "title": "Burnham plans to embed AI across UK public services and economy",
-   "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-   "source": "The Guardian",
-   "published": "2026-12-15T07:33:37Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’…"
   }
  ]
 }
