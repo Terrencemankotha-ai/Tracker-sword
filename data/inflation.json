@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T23:52:58Z",
- "checked_at": "2026-12-18T23:52:58Z",
+ "updated_at": "2026-12-19T04:59:26Z",
+ "checked_at": "2026-12-19T04:59:26Z",
  "latest": [
   {
    "code": "USD",
@@ -37,7 +37,7 @@
    "target_high": 2.0,
    "target_note": "ECB 2%",
    "released": "2026-11-04",
-   "next_release": "2026-12-18",
+   "next_release": "2027-01-18",
    "next_period": "2026-10",
    "agency": "Eurostat",
    "source_url": "https://ec.europa.eu/eurostat/web/hicp",
