@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-20T14:25:32Z",
- "checked_at": "2026-12-20T14:25:32Z",
+ "updated_at": "2026-12-20T18:48:30Z",
+ "checked_at": "2026-12-20T18:48:30Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Serbians to get a new president for Christmas",
+   "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-20T18:15:01Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Balkan election, early market closures, US and UK GDP updates"
+  },
   {
    "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
    "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
@@ -603,16 +613,6 @@
     "XAU"
    ],
    "summary": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026."
-  },
-  {
-   "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
-   "link": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-15T10:10:46Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Labour market snapshot comes ahead of Bank of England interest rate decision this week"
   }
  ]
 }
