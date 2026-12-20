@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-20T18:48:30Z",
- "checked_at": "2026-12-20T18:48:30Z",
+ "updated_at": "2026-12-20T22:18:39Z",
+ "checked_at": "2026-12-20T22:18:39Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
+   "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner",
+   "source": "Nikkei Asia",
+   "published": "2026-12-20T22:18:39Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
+   "link": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
+   "source": "ABC News (AU)",
+   "published": "2026-12-20T19:53:19Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas."
+  },
   {
    "title": "Serbians to get a new president for Christmas",
    "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
@@ -593,26 +613,6 @@
     "USD"
    ],
    "summary": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more."
-  },
-  {
-   "title": "Fed independence triumphs over Trump",
-   "link": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-15T12:30:08Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US president’s aggressive moves amounted to nothing and he is out of ammunition"
-  },
-  {
-   "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
-   "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-15T12:30:00Z",
-   "codes": [
-    "XAU"
-   ],
-   "summary": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026."
   }
  ]
 }
