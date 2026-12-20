@@ -1,10 +1,23 @@
 {
- "updated_at": "2026-12-20T07:58:43Z",
- "checked_at": "2026-12-20T07:58:43Z",
+ "updated_at": "2026-12-20T14:25:32Z",
+ "checked_at": "2026-12-20T14:25:32Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
+   "source": "The Guardian",
+   "published": "2026-12-20T14:00:09Z",
+   "codes": [
+    "USD",
+    "JPY",
+    "GBP",
+    "AUD"
+   ],
+   "summary": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift Get our breaking news email , free app or daily news podcast A sluggish Australian…"
+  },
   {
    "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
    "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
@@ -600,16 +613,6 @@
     "GBP"
    ],
    "summary": "Labour market snapshot comes ahead of Bank of England interest rate decision this week"
-  },
-  {
-   "title": "European Central Bank’s last rate rise under Lagarde",
-   "link": "https://www.ft.com/content/d5b70dfe-88df-47dd-a58a-b8472af7054f",
-   "source": "Financial Times",
-   "published": "2026-12-15T09:46:50Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "The FT’s guide on what to look out for on December 17"
   }
  ]
 }
