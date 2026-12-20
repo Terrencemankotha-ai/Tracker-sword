@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-19T15:51:43Z",
- "checked_at": "2026-12-19T15:51:43Z",
+ "updated_at": "2026-12-20T07:58:43Z",
+ "checked_at": "2026-12-20T07:58:43Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
+   "source": "Nikkei Asia",
+   "published": "2026-12-20T07:58:42Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Japanese companies issue record $160bn in foreign-currency bonds",
    "link": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
@@ -600,16 +610,6 @@
     "EUR"
    ],
    "summary": "The FT’s guide on what to look out for on December 17"
-  },
-  {
-   "title": "UK wage growth grinds to halt and unemployment rises",
-   "link": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-   "source": "The Guardian",
-   "published": "2026-12-15T08:24:26Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen,…"
   }
  ]
 }
