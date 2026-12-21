@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-20T22:18:39Z",
- "checked_at": "2026-12-20T22:18:39Z",
+ "updated_at": "2026-12-21T07:51:41Z",
+ "checked_at": "2026-12-21T07:51:41Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
+   "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
+   "source": "Nikkei Asia",
+   "published": "2026-12-21T07:51:41Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Has Australia’s economic luck finally run out?",
+   "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-21T00:40:10Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027"
+  },
   {
    "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
    "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner",
@@ -14,6 +34,16 @@
     "JPY"
    ],
    "summary": ""
+  },
+  {
+   "title": "ASX gains 1per cent in broad rally; market strategist says 2027 recession a 'coin toss' — as it happened",
+   "link": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+   "source": "ABC News (AU)",
+   "published": "2026-12-20T20:06:25Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The ASX makes solid 1 per cent gain, while a leading market strategist says the odds of an Australian recession is a \"coin toss\"."
   },
   {
    "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
@@ -583,36 +613,6 @@
     "USD"
    ],
    "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence"
-  },
-  {
-   "title": "UK electric vehicle sales target to be cut by government",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-15T13:31:51Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
-  },
-  {
-   "title": "Australia's housing market takes $500 billion hit as prices tumble",
-   "link": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826",
-   "source": "ABC News (AU)",
-   "published": "2026-12-15T13:00:41Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The total value of residential real estate fell from $12.2 trillion to $11.7 trillion in the year to November, according to Cotality data."
-  },
-  {
-   "title": "Stocks are in correction. A recession signal is close.",
-   "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-15T12:31:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more."
   }
  ]
 }
