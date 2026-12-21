@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-21T07:51:41Z",
- "checked_at": "2026-12-21T07:51:41Z",
+ "updated_at": "2026-12-21T17:52:08Z",
+ "checked_at": "2026-12-21T17:52:08Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "EU and UK approve plan to delay EV tariffs",
+   "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-21T15:29:39Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets"
+  },
   {
    "title": "Japan's yen interventions make 'Mrs. Watanabe' an unlikely winner",
    "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
@@ -603,16 +613,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "AI boom adds to stubborn U.S. inflation, wholesale price report shows",
-   "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-15T13:35:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Wholesale costs fell in November thanks to cheaper oil, but price pressures in the guts of the economy signaled the persistence of elevated inflation, especially in equipment tied to artificial intelligence"
   }
  ]
 }
