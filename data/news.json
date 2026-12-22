@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-22T14:58:17Z",
- "checked_at": "2026-12-22T14:58:17Z",
+ "updated_at": "2026-12-22T20:49:37Z",
+ "checked_at": "2026-12-22T20:49:37Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Fed to deliver more tightening in first half of 2027",
+   "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+   "source": "Financial Times",
+   "published": "2026-12-22T16:30:01Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve"
+  },
+  {
+   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+   "source": "The Guardian",
+   "published": "2026-12-22T15:00:06Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal…"
+  },
   {
    "title": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
@@ -594,26 +614,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "UK inflation rate remains at 3.6%",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T07:11:53Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices."
-  },
-  {
-   "title": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
-   "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-   "source": "The Guardian",
-   "published": "2026-12-16T07:03:28Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last…"
   }
  ]
 }
