@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-22T07:01:21Z",
- "checked_at": "2026-12-22T07:01:21Z",
+ "updated_at": "2026-12-22T14:58:17Z",
+ "checked_at": "2026-12-22T14:58:17Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+   "source": "The Guardian",
+   "published": "2026-12-22T14:49:34Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Real household disposable income per head growth was flat in July-September 2026, new data shows UK borrowed less than expected last month as debt interest rates fall Today’s downward revision to UK growth in the…"
+  },
+  {
+   "title": "UK borrows less than expected in November as debt interest rates fall",
+   "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+   "source": "The Guardian",
+   "published": "2026-12-22T11:53:39Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in…"
+  },
+  {
+   "title": "ECB likely to raise rates again at start of the de Cos era",
+   "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+   "source": "Financial Times",
+   "published": "2026-12-22T05:30:03Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Read the December scenario by the FT’s Monetary Policy Radar team"
+  },
   {
    "title": "Euro set for biggest yearly drop in more than a decade",
    "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
@@ -584,36 +614,6 @@
     "GBP"
    ],
    "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last…"
-  },
-  {
-   "title": "Inflation unexpectedly held steady at 3.6% in November",
-   "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-16T07:01:13Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Figure comes ahead of Bank of England interest rate decision this week"
-  },
-  {
-   "title": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-   "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-16T05:00:15Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’"
-  },
-  {
-   "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-   "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-16T05:00:14Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs"
   }
  ]
 }
