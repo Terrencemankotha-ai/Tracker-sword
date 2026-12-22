@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-21T17:52:08Z",
- "checked_at": "2026-12-21T17:52:08Z",
+ "updated_at": "2026-12-22T00:26:58Z",
+ "checked_at": "2026-12-22T00:26:58Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Condo prices in prime Tokyo districts fall more sharply than in 2008",
+   "link": "https://asia.nikkei.com/business/markets/property/condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008",
+   "source": "Nikkei Asia",
+   "published": "2026-12-22T00:26:57Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "EU and UK approve plan to delay EV tariffs",
    "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
@@ -603,16 +613,6 @@
     "GBP"
    ],
    "summary": "Since the pandemic, water and energy bills have risen nearly twice as fast as wages. Isabella Weber explains why governments needn’t be powerless Ahead of this week’s publication of Andy Burnham’s 10-year plan, the…"
-  },
-  {
-   "title": "Why higher rates are not luring Japanese money home",
-   "link": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
-   "source": "Nikkei Asia",
-   "published": "2026-12-15T14:48:24Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
