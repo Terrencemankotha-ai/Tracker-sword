@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T20:49:37Z",
- "checked_at": "2026-12-22T20:49:37Z",
+ "updated_at": "2026-12-23T01:17:53Z",
+ "checked_at": "2026-12-23T01:17:53Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -575,6 +575,16 @@
    "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for…"
   },
   {
+   "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
+   "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+   "source": "The Guardian",
+   "published": "2026-12-16T08:27:48Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last…"
+  },
+  {
    "title": "November inflation data adds to case for a BoE December hold",
    "link": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
    "source": "Financial Times",
@@ -601,16 +611,6 @@
    "published": "2026-12-16T07:22:28Z",
    "codes": [
     "USD",
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Japan bond yields fall as foreign investors reassess fiscal risks",
-   "link": "https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks",
-   "source": "Nikkei Asia",
-   "published": "2026-12-16T07:22:28Z",
-   "codes": [
     "JPY"
    ],
    "summary": ""
