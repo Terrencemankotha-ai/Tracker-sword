@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-23T01:17:53Z",
- "checked_at": "2026-12-23T01:17:53Z",
+ "updated_at": "2026-12-23T07:50:47Z",
+ "checked_at": "2026-12-23T07:50:47Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Bank of England to raise rates in February and then pause in a central scenario",
+   "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+   "source": "Financial Times",
+   "published": "2026-12-23T05:30:02Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team"
+  },
+  {
+   "title": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
+   "link": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+   "source": "ABC News (AU)",
+   "published": "2026-12-22T20:36:05Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices."
+  },
   {
    "title": "Fed to deliver more tightening in first half of 2027",
    "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
@@ -593,27 +613,6 @@
     "GBP"
    ],
    "summary": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation"
-  },
-  {
-   "title": "Japan regional banks' bond issuance soars sevenfold in funding race",
-   "link": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race",
-   "source": "Nikkei Asia",
-   "published": "2026-12-16T07:22:28Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Fed tightening dims outlook for another US-Japan yen intervention",
-   "link": "https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention",
-   "source": "Nikkei Asia",
-   "published": "2026-12-16T07:22:28Z",
-   "codes": [
-    "USD",
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
