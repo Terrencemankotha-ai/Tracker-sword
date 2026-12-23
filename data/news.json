@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-23T15:45:33Z",
- "checked_at": "2026-12-23T15:45:33Z",
+ "updated_at": "2026-12-23T21:17:40Z",
+ "checked_at": "2026-12-23T21:17:40Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan underwear brand Wacoal taps Bollywood star, lower prices for India market",
+   "link": "https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market",
+   "source": "Nikkei Asia",
+   "published": "2026-12-23T21:17:40Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
    "link": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
@@ -583,26 +593,6 @@
     "GBP"
    ],
    "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
-  },
-  {
-   "title": "MPR preview: Bank of Japan’s December meeting",
-   "link": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-   "source": "Financial Times",
-   "published": "2026-12-16T18:10:07Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "The FT’s guide on what to look out for on December 18"
-  },
-  {
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC",
-   "published": "2026-12-16T18:09:56Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks."
   }
  ]
 }
