@@ -1,10 +1,50 @@
 {
- "updated_at": "2026-12-23T07:50:47Z",
- "checked_at": "2026-12-23T07:50:47Z",
+ "updated_at": "2026-12-23T15:45:33Z",
+ "checked_at": "2026-12-23T15:45:33Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
+   "link": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
+   "source": "Nikkei Asia",
+   "published": "2026-12-23T15:45:33Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+   "source": "CNBC",
+   "published": "2026-12-23T15:16:06Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+  },
+  {
+   "title": "Bank of Japan to stick with quarterly rate rises for now",
+   "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+   "source": "Financial Times",
+   "published": "2026-12-23T14:30:06Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team"
+  },
+  {
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-23T14:25:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four…"
+  },
   {
    "title": "Bank of England to raise rates in February and then pause in a central scenario",
    "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
@@ -563,56 +603,6 @@
     "USD"
    ],
    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks."
-  },
-  {
-   "title": "Corporate America to boost prices sharply again in 2027",
-   "link": "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-16T12:30:09Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "US finance chiefs expect strong inflation pressures to persist despite Federal Reserve rate rises"
-  },
-  {
-   "title": "What is happening to UK prices?",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T12:28:25Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices."
-  },
-  {
-   "title": "Is Christmas more expensive this year?",
-   "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-16T11:50:47Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for…"
-  },
-  {
-   "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-   "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-   "source": "The Guardian",
-   "published": "2026-12-16T08:27:48Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last…"
-  },
-  {
-   "title": "November inflation data adds to case for a BoE December hold",
-   "link": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
-   "source": "Financial Times",
-   "published": "2026-12-16T07:59:50Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation"
   }
  ]
 }
