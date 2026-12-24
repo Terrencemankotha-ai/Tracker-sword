@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-23T21:17:40Z",
- "checked_at": "2026-12-23T21:17:40Z",
+ "updated_at": "2026-12-24T01:52:36Z",
+ "checked_at": "2026-12-24T01:52:36Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Australia's new lobster rival in China is growing fast",
+   "link": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+   "source": "ABC News (AU)",
+   "published": "2026-12-23T22:00:44Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades."
+  },
   {
    "title": "Japan underwear brand Wacoal taps Bollywood star, lower prices for India market",
    "link": "https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market",
@@ -561,38 +571,6 @@
     "JPY"
    ],
    "summary": "Expectations of an increase in borrowing costs on Friday turn attention to BoJ’s tightening pace in 2027"
-  },
-  {
-   "title": "Unemployment dips slightly to 4.8pc in November as part-time jobs increase",
-   "link": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
-   "source": "ABC News (AU)",
-   "published": "2026-12-17T00:49:42Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Australia's unemployment rate has declined slightly to 4.8 per cent in November from 4.9 per cent in October, in seasonally adjusted terms."
-  },
-  {
-   "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-   "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-   "source": "The Guardian",
-   "published": "2026-12-17T00:36:27Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and…"
-  },
-  {
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "source": "CNBC",
-   "published": "2026-12-17T00:01:01Z",
-   "codes": [
-    "USD",
-    "EUR",
-    "GBP"
-   ],
-   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively."
   }
  ]
 }
