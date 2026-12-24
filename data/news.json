@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T16:26:28Z",
- "checked_at": "2026-12-24T16:26:28Z",
+ "updated_at": "2026-12-24T21:29:53Z",
+ "checked_at": "2026-12-24T21:29:53Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -449,26 +449,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "The 'demoralising' reality of Australia's competitive jobs market",
-   "link": "https://www.abc.net.au/news/2026-12-18/unemployed-australians-jobless-stories/107498232",
-   "source": "ABC News (AU)",
-   "published": "2026-12-17T18:00:00Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "What is it like to be unemployed right now? More than 100 readers told us about the \"soul-sucking\" reality of searching for a job."
-  },
-  {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-   "source": "CNBC",
-   "published": "2026-12-17T16:27:31Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane."
   }
  ]
 }
