@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-24T01:52:36Z",
- "checked_at": "2026-12-24T01:52:36Z",
+ "updated_at": "2026-12-24T08:45:26Z",
+ "checked_at": "2026-12-24T08:45:26Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+   "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+   "source": "The Guardian",
+   "published": "2026-12-24T06:00:53Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists…"
+  },
+  {
+   "title": "Donald Trump to decide if Australian lamb should have higher tariffs",
+   "link": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
+   "source": "ABC News (AU)",
+   "published": "2026-12-24T02:12:45Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say."
+  },
   {
    "title": "Australia's new lobster rival in China is growing fast",
    "link": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
@@ -24,6 +44,16 @@
     "JPY"
    ],
    "summary": ""
+  },
+  {
+   "title": "ASX rose after strong results on Wall Street — as it happened",
+   "link": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+   "source": "ABC News (AU)",
+   "published": "2026-12-23T20:42:37Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The Aussie share market made solid gains during Christmas Eve trading, led by Basic Materials and the Retail sectors, while the price of oil hovered around $US90 a barrel."
   },
   {
    "title": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
@@ -521,56 +551,6 @@
     "GBP"
    ],
    "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices"
-  },
-  {
-   "title": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
-   "link": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
-   "source": "The Guardian",
-   "published": "2026-12-17T06:42:20Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "In today’s newsletter: Long-term plans have often been derided as political vanity projects, but with public services under pressure and voters weary of short-termism, Burnham hopes to prove his blueprint is…"
-  },
-  {
-   "title": "The ghosts of corrections past",
-   "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-17T05:00:16Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "If things get worse for stocks, the Fed won’t be able to save us"
-  },
-  {
-   "title": "Hold the cola: How Aussie-made craft rum is coming for whisky's crown",
-   "link": "https://www.abc.net.au/news/2026-12-17/wollongong-craft-rum-makers-win-international-award/107485010",
-   "source": "ABC News (AU)",
-   "published": "2026-12-17T04:00:00Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Rum producer Ryan Aitchison is on a mission to reintroduce people to rum as a complex sipping spirit that can target whisky's market share."
-  },
-  {
-   "title": "More bad news for retail workers with further David Jones stores to close",
-   "link": "https://www.abc.net.au/news/2026-12-17/david-jones-more-store-closures-receivers/107510922",
-   "source": "ABC News (AU)",
-   "published": "2026-12-17T03:52:52Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "After already announcing 19 of its 38 stores would close, David Jones is now going to shutter more of its department stores across Australia. The workers' union believes this puts another 510 retail jobs on the…"
-  },
-  {
-   "title": "Japan interest rates could climb above 2% next year, economists say",
-   "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-17T03:51:22Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Expectations of an increase in borrowing costs on Friday turn attention to BoJ’s tightening pace in 2027"
   }
  ]
 }
