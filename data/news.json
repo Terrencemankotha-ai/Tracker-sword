@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-25T16:31:00Z",
- "checked_at": "2026-12-25T16:31:00Z",
+ "updated_at": "2026-12-25T21:35:01Z",
+ "checked_at": "2026-12-25T21:35:01Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Japan greenlights draft budget with record spending hikes",
+   "link": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+   "source": "Nikkei Asia",
+   "published": "2026-12-25T21:35:00Z",
+   "codes": [
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
    "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
@@ -318,26 +328,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-   "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-18T20:44:52Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
-  },
-  {
-   "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
-   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-18T16:42:48Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free UK…"
   }
  ]
 }
