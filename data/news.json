@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T21:29:53Z",
- "checked_at": "2026-12-24T21:29:53Z",
+ "updated_at": "2026-12-25T01:45:55Z",
+ "checked_at": "2026-12-25T01:45:55Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -419,36 +419,6 @@
     "JPY"
    ],
    "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year"
-  },
-  {
-   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T00:42:47Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people."
-  },
-  {
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "source": "CNBC",
-   "published": "2026-12-18T00:00:10Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
-  },
-  {
-   "title": "The yuan is chasing borrowers; the yen kept its investors",
-   "link": "https://asia.nikkei.com/opinion/the-yuan-is-chasing-borrowers-the-yen-kept-its-investors",
-   "source": "Nikkei Asia",
-   "published": "2026-12-17T23:03:06Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
