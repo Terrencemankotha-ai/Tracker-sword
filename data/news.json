@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T01:45:55Z",
- "checked_at": "2026-12-25T01:45:55Z",
+ "updated_at": "2026-12-25T08:56:09Z",
+ "checked_at": "2026-12-25T08:56:09Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -378,47 +378,6 @@
     "JPY"
    ],
    "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move"
-  },
-  {
-   "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
-   "link": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027",
-   "source": "Nikkei Asia",
-   "published": "2026-12-18T08:44:28Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-18T08:35:22Z",
-   "codes": [
-    "JPY",
-    "GBP"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free The Bank of Japan has joined the ranks of central banks raising…"
-  },
-  {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "published": "2026-12-18T08:12:12Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
-  },
-  {
-   "title": "Bank of Japan raises rates to 31-year high",
-   "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-18T04:19:52Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year"
   }
  ]
 }
