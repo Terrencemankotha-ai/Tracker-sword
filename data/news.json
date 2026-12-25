@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T08:56:09Z",
- "checked_at": "2026-12-25T08:56:09Z",
+ "updated_at": "2026-12-25T16:31:00Z",
+ "checked_at": "2026-12-25T16:31:00Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -330,54 +330,14 @@
    "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
   },
   {
-   "title": "Santa pause",
-   "link": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
-   "source": "Financial Times",
-   "published": "2026-12-18T16:30:09Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers"
-  },
-  {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "source": "CNBC",
-   "published": "2026-12-18T15:02:49Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
-  },
-  {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "source": "CNBC",
-   "published": "2026-12-18T14:48:16Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices."
-  },
-  {
-   "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-   "link": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+   "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
+   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
    "source": "The Guardian",
-   "published": "2026-12-18T09:41:21Z",
+   "published": "2026-12-18T16:42:48Z",
    "codes": [
     "GBP"
    ],
-   "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI…"
-  },
-  {
-   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-   "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-   "source": "Financial Times",
-   "published": "2026-12-18T09:38:35Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move"
+   "summary": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and November Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free UK…"
   }
  ]
 }
