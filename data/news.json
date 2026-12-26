@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-25T21:35:01Z",
- "checked_at": "2026-12-25T21:35:01Z",
+ "updated_at": "2026-12-26T19:41:09Z",
+ "checked_at": "2026-12-26T19:41:09Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+   "link": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+   "source": "ABC News (AU)",
+   "published": "2026-12-26T18:57:58Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase."
+  },
   {
    "title": "Japan greenlights draft budget with record spending hikes",
    "link": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
@@ -314,16 +324,6 @@
    "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
    "source": "Nikkei Asia",
    "published": "2026-12-20T07:58:42Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Japanese companies issue record $160bn in foreign-currency bonds",
-   "link": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds",
-   "source": "Nikkei Asia",
-   "published": "2026-12-19T15:51:42Z",
    "codes": [
     "JPY"
    ],
