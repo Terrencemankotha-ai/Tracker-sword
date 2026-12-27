@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T23:37:51Z",
- "checked_at": "2026-12-26T23:37:51Z",
+ "updated_at": "2026-12-27T05:33:27Z",
+ "checked_at": "2026-12-27T05:33:27Z",
  "latest": [
   {
    "code": "USD",
@@ -103,7 +103,7 @@
    "target_high": 3.0,
    "target_note": "RBA 2–3% band",
    "released": "2026-11-26",
-   "next_release": "2026-12-26",
+   "next_release": "2027-01-26",
    "next_period": "2026-11",
    "agency": "Australian Bureau of Statistics",
    "source_url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
