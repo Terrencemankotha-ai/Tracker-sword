@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T12:04:09Z",
- "checked_at": "2026-12-27T12:04:09Z",
+ "updated_at": "2026-12-27T18:00:28Z",
+ "checked_at": "2026-12-27T18:00:28Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -325,19 +325,6 @@
     "GBP"
    ],
    "summary": "Balkan election, early market closures, US and UK GDP updates"
-  },
-  {
-   "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-   "source": "The Guardian",
-   "published": "2026-12-20T14:00:09Z",
-   "codes": [
-    "USD",
-    "JPY",
-    "GBP",
-    "AUD"
-   ],
-   "summary": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift Get our breaking news email , free app or daily news podcast A sluggish Australian…"
   }
  ]
 }
