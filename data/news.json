@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-27T18:00:28Z",
- "checked_at": "2026-12-27T18:00:28Z",
+ "updated_at": "2026-12-27T22:09:07Z",
+ "checked_at": "2026-12-27T22:09:07Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "link": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
+   "source": "Nikkei Asia",
+   "published": "2026-12-27T22:09:07Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": ""
+  },
   {
    "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
    "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
@@ -295,36 +305,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "ASX gains 1per cent in broad rally; market strategist says 2027 recession a 'coin toss' — as it happened",
-   "link": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
-   "source": "ABC News (AU)",
-   "published": "2026-12-20T20:06:25Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The ASX makes solid 1 per cent gain, while a leading market strategist says the odds of an Australian recession is a \"coin toss\"."
-  },
-  {
-   "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
-   "link": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
-   "source": "ABC News (AU)",
-   "published": "2026-12-20T19:53:19Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Tasmanians are finding a way to get the food and drink they need in the lead-up to Christmas."
-  },
-  {
-   "title": "Serbians to get a new president for Christmas",
-   "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-20T18:15:01Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Balkan election, early market closures, US and UK GDP updates"
   }
  ]
 }
