@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-26T19:41:09Z",
- "checked_at": "2026-12-26T19:41:09Z",
+ "updated_at": "2026-12-27T12:04:09Z",
+ "checked_at": "2026-12-27T12:04:09Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+   "link": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+   "source": "The Guardian",
+   "published": "2026-12-27T12:00:52Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forces The UK economy was battered by harsh global forces in 2026, from Donald Trump’s war…"
+  },
+  {
+   "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+   "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-27T05:00:20Z",
+   "codes": [
+    "EUR"
+   ],
+   "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February"
+  },
   {
    "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
    "link": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
@@ -318,16 +338,6 @@
     "AUD"
    ],
    "summary": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shift Get our breaking news email , free app or daily news podcast A sluggish Australian…"
-  },
-  {
-   "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
-   "link": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision",
-   "source": "Nikkei Asia",
-   "published": "2026-12-20T07:58:42Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
