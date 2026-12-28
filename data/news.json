@@ -1,10 +1,20 @@
 {
- "updated_at": "2026-12-27T22:09:07Z",
- "checked_at": "2026-12-27T22:09:07Z",
+ "updated_at": "2026-12-28T02:22:51Z",
+ "checked_at": "2026-12-28T02:22:51Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+   "link": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+   "source": "The Guardian",
+   "published": "2026-12-28T00:01:05Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after…"
+  },
   {
    "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
    "link": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
@@ -281,26 +291,6 @@
    "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-interventions-make-mrs.-watanabe-an-unlikely-winner",
    "source": "Nikkei Asia",
    "published": "2026-12-21T07:51:41Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Has Australia’s economic luck finally run out?",
-   "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-21T00:40:10Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027"
-  },
-  {
-   "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
-   "link": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner",
-   "source": "Nikkei Asia",
-   "published": "2026-12-20T22:18:39Z",
    "codes": [
     "JPY"
    ],
