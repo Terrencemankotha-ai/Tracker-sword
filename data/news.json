@@ -1,10 +1,31 @@
 {
- "updated_at": "2026-12-29T12:23:12Z",
- "checked_at": "2026-12-29T12:23:12Z",
+ "updated_at": "2026-12-29T20:27:21Z",
+ "checked_at": "2026-12-29T20:27:21Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-29T18:43:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
+  },
+  {
+   "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+   "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+   "source": "The Guardian",
+   "published": "2026-12-29T15:00:02Z",
+   "codes": [
+    "EUR",
+    "GBP"
+   ],
+   "summary": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European…"
+  },
   {
    "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
    "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
@@ -244,36 +265,6 @@
     "USD"
    ],
    "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices."
-  },
-  {
-   "title": "Fed to deliver more tightening in first half of 2027",
-   "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-   "source": "Financial Times",
-   "published": "2026-12-22T16:30:01Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve"
-  },
-  {
-   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-   "source": "The Guardian",
-   "published": "2026-12-22T15:00:06Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a Pacific trade deal…"
-  },
-  {
-   "title": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
-   "link": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-   "source": "The Guardian",
-   "published": "2026-12-22T14:49:34Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Real household disposable income per head growth was flat in July-September 2026, new data shows UK borrowed less than expected last month as debt interest rates fall Today’s downward revision to UK growth in the…"
   }
  ]
 }
