@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T21:07:00Z",
- "checked_at": "2026-12-28T21:07:00Z",
+ "updated_at": "2026-12-29T03:42:41Z",
+ "checked_at": "2026-12-29T03:42:41Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -274,26 +274,6 @@
     "EUR"
    ],
    "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency"
-  },
-  {
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "source": "CNBC",
-   "published": "2026-12-22T02:48:32Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds."
-  },
-  {
-   "title": "Condo prices in prime Tokyo districts fall more sharply than in 2008",
-   "link": "https://asia.nikkei.com/business/markets/property/condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008",
-   "source": "Nikkei Asia",
-   "published": "2026-12-22T00:26:57Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
   }
  ]
 }
