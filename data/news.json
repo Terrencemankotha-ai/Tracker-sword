@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-29T03:42:41Z",
- "checked_at": "2026-12-29T03:42:41Z",
+ "updated_at": "2026-12-29T12:23:12Z",
+ "checked_at": "2026-12-29T12:23:12Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
+   "link": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
+   "source": "The Guardian",
+   "published": "2026-12-29T11:00:50Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster year It was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices, the two largest…"
+  },
+  {
+   "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+   "link": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+   "source": "The Guardian",
+   "published": "2026-12-29T10:09:46Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the…"
+  },
+  {
+   "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
+   "link": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776",
+   "source": "ABC News (AU)",
+   "published": "2026-12-29T08:31:45Z",
+   "codes": [
+    "AUD"
+   ],
+   "summary": "The Australian dollar has been in decline over the past 12 months and that has real consequences for those headed overseas."
+  },
   {
    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
    "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
@@ -244,36 +274,6 @@
     "GBP"
    ],
    "summary": "Real household disposable income per head growth was flat in July-September 2026, new data shows UK borrowed less than expected last month as debt interest rates fall Today’s downward revision to UK growth in the…"
-  },
-  {
-   "title": "UK borrows less than expected in November as debt interest rates fall",
-   "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-   "source": "The Guardian",
-   "published": "2026-12-22T11:53:39Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in…"
-  },
-  {
-   "title": "ECB likely to raise rates again at start of the de Cos era",
-   "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
-   "source": "Financial Times",
-   "published": "2026-12-22T05:30:03Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "Read the December scenario by the FT’s Monetary Policy Radar team"
-  },
-  {
-   "title": "Euro set for biggest yearly drop in more than a decade",
-   "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-22T05:00:14Z",
-   "codes": [
-    "EUR"
-   ],
-   "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency"
   }
  ]
 }
