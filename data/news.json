@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T20:27:21Z",
- "checked_at": "2026-12-29T20:27:21Z",
+ "updated_at": "2026-12-30T01:35:08Z",
+ "checked_at": "2026-12-30T01:35:08Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -255,16 +255,6 @@
     "GBP"
    ],
    "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team"
-  },
-  {
-   "title": "ASX jumps despite Wall Street retreat, oil prices rise, Coles sales soar — as it happened",
-   "link": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
-   "source": "ABC News (AU)",
-   "published": "2026-12-22T20:36:05Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices."
   }
  ]
 }
