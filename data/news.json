@@ -1,10 +1,40 @@
 {
- "updated_at": "2026-12-30T01:35:08Z",
- "checked_at": "2026-12-30T01:35:08Z",
+ "updated_at": "2026-12-30T08:39:16Z",
+ "checked_at": "2026-12-30T08:39:16Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
+   "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-30T08:20:34Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Average house price fell in December for fourth month running Overnight, Meta’s chief AI officer has apologised after a leaked recording revealed he used offensive language at an event this summer. The New York Times…"
+  },
+  {
+   "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+   "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+   "source": "The Guardian",
+   "published": "2026-12-30T06:00:13Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.…"
+  },
+  {
+   "title": "Revisiting our estimates for the Fed’s neutral rate",
+   "link": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+   "source": "Financial Times",
+   "published": "2026-12-30T04:30:03Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Rise in AI spending is pushing US equilibrium rate up"
+  },
   {
    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
@@ -245,16 +275,6 @@
     "USD"
    ],
    "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four…"
-  },
-  {
-   "title": "Bank of England to raise rates in February and then pause in a central scenario",
-   "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
-   "source": "Financial Times",
-   "published": "2026-12-23T05:30:02Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team"
   }
  ]
 }
