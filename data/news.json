@@ -1,10 +1,50 @@
 {
- "updated_at": "2026-12-30T16:57:30Z",
- "checked_at": "2026-12-30T16:57:30Z",
+ "updated_at": "2026-12-30T22:45:13Z",
+ "checked_at": "2026-12-30T22:45:13Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+   "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+   "source": "The Guardian",
+   "published": "2026-12-30T21:20:02Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for…"
+  },
+  {
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-30T21:14:13Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading"
+  },
+  {
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "source": "CNBC",
+   "published": "2026-12-30T19:43:41Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting."
+  },
+  {
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+   "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-30T19:41:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month."
+  },
   {
    "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
@@ -235,36 +275,6 @@
     "AUD"
    ],
    "summary": "The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say."
-  },
-  {
-   "title": "Australia's new lobster rival in China is growing fast",
-   "link": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
-   "source": "ABC News (AU)",
-   "published": "2026-12-23T22:00:44Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades."
-  },
-  {
-   "title": "Japan underwear brand Wacoal taps Bollywood star, lower prices for India market",
-   "link": "https://asia.nikkei.com/business/retail/japan-underwear-brand-wacoal-taps-bollywood-star-lower-prices-for-india-market",
-   "source": "Nikkei Asia",
-   "published": "2026-12-23T21:17:40Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "ASX rose after strong results on Wall Street — as it happened",
-   "link": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
-   "source": "ABC News (AU)",
-   "published": "2026-12-23T20:42:37Z",
-   "codes": [
-    "AUD"
-   ],
-   "summary": "The Aussie share market made solid gains during Christmas Eve trading, led by Basic Materials and the Retail sectors, while the price of oil hovered around $US90 a barrel."
   }
  ]
 }
