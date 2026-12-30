@@ -1,10 +1,30 @@
 {
- "updated_at": "2026-12-30T08:39:16Z",
- "checked_at": "2026-12-30T08:39:16Z",
+ "updated_at": "2026-12-30T16:57:30Z",
+ "checked_at": "2026-12-30T16:57:30Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+   "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "published": "2026-12-30T16:41:00Z",
+   "codes": [
+    "USD"
+   ],
+   "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?"
+  },
+  {
+   "title": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
+   "link": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+   "source": "The Guardian",
+   "published": "2026-12-30T12:10:13Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responses To mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her generation has been…"
+  },
   {
    "title": "UK house price growth ground to a halt in 2026 as Iran war drove up inflation – business live",
    "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
@@ -14,6 +34,16 @@
     "GBP"
    ],
    "summary": "Average house price fell in December for fourth month running Overnight, Meta’s chief AI officer has apologised after a leaked recording revealed he used offensive language at an event this summer. The New York Times…"
+  },
+  {
+   "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+   "source": "The Guardian",
+   "published": "2026-12-30T08:00:15Z",
+   "codes": [
+    "GBP"
+   ],
+   "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts that underpin the UK economy in 2027…"
   },
   {
    "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
@@ -235,46 +265,6 @@
     "AUD"
    ],
    "summary": "The Aussie share market made solid gains during Christmas Eve trading, led by Basic Materials and the Retail sectors, while the price of oil hovered around $US90 a barrel."
-  },
-  {
-   "title": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
-   "link": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
-   "source": "Nikkei Asia",
-   "published": "2026-12-23T15:45:33Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "source": "CNBC",
-   "published": "2026-12-23T15:16:06Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
-  },
-  {
-   "title": "Bank of Japan to stick with quarterly rate rises for now",
-   "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
-   "source": "Financial Times",
-   "published": "2026-12-23T14:30:06Z",
-   "codes": [
-    "JPY"
-   ],
-   "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team"
-  },
-  {
-   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-   "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "published": "2026-12-23T14:25:00Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four…"
   }
  ]
 }
