@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-31T12:11:44Z",
- "checked_at": "2026-12-31T12:11:44Z",
+ "updated_at": "2026-12-31T20:12:26Z",
+ "checked_at": "2026-12-31T20:12:26Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "link": "https://asia.nikkei.com/business/markets/currencies/yen-ends-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+   "source": "Nikkei Asia",
+   "published": "2026-12-31T20:12:26Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
    "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
@@ -245,16 +256,6 @@
     "JPY"
    ],
    "summary": ""
-  },
-  {
-   "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-   "link": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-   "source": "The Guardian",
-   "published": "2026-12-24T15:44:59Z",
-   "codes": [
-    "USD"
-   ],
-   "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is…"
   }
  ]
 }
