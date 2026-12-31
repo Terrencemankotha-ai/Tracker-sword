@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T03:39:56Z",
- "checked_at": "2026-12-31T03:39:56Z",
+ "updated_at": "2026-12-31T12:11:44Z",
+ "checked_at": "2026-12-31T12:11:44Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
@@ -255,16 +255,6 @@
     "USD"
    ],
    "summary": "Rolling coverage of the latest economic and financial news What is a Santa rally and why does it happen? US and China agree to extend trade truce for another six months Today’s Santa rally means the FTSE 100 is…"
-  },
-  {
-   "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-   "link": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-   "source": "The Guardian",
-   "published": "2026-12-24T06:00:53Z",
-   "codes": [
-    "GBP"
-   ],
-   "summary": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists…"
   }
  ]
 }
