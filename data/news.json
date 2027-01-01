@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-31T20:12:26Z",
- "checked_at": "2026-12-31T20:12:26Z",
+ "updated_at": "2027-01-01T01:38:25Z",
+ "checked_at": "2027-01-01T01:38:25Z",
  "feeds_ok": 8,
  "feeds_total": 8,
  "problems": [],
  "items": [
+  {
+   "title": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "link": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+   "source": "Nikkei Asia",
+   "published": "2027-01-01T01:38:25Z",
+   "codes": [
+    "USD",
+    "JPY"
+   ],
+   "summary": ""
+  },
   {
    "title": "Yen ends 2026 at 40-year-end low against dollar, but not weakest major currency",
    "link": "https://asia.nikkei.com/business/markets/currencies/yen-ends-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",

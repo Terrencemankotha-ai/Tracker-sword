@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T20:12:25Z",
- "checked_at": "2026-12-31T20:12:25Z",
+ "updated_at": "2027-01-01T01:38:23Z",
+ "checked_at": "2027-01-01T01:38:23Z",
  "latest": [
   {
    "code": "USD",
@@ -226,7 +226,7 @@
   }
  ],
  "problems": [
-  "AUD primary: https://data.api.abs.gov.au/rest/data/ABS,CPI_M/all?startPeriod=2025-09&format=csvfilewithlabels: HTTP Error 503: Service Temporarily Unavailable"
+  "AUD primary: https://data.api.abs.gov.au/rest/data/ABS,CPI_M/all?startPeriod=2025-10&format=csvfilewithlabels: HTTP Error 503: Service Temporarily Unavailable"
  ],
  "policy": {
   "as_of": "2026-11-14",
